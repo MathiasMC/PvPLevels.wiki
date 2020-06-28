@@ -60,4 +60,26 @@ public List<String> getGlobalQueue()
 public int getGlobalQueueNumber(String uuid)
 
 public int getGlobalQueueSize(String uuid)
+
+public String getGlobalNamePlaceholder()
+
+public String getGlobalPlaceholder()
+
+public String getGlobalTimePlaceholder()
+
+public String getGlobalTimeLeftPlaceholder()
+
+public String getGlobalTimePrefixPlaceholder()
+
+public String getGlobalTimeLeftPrefixPlaceholder()
+
+public String getPersonalPlaceholder(String uuid)
+
+public String getPersonalTimePlaceholder(String uuid)
+
+public String getPersonalTimeLeftPlaceholder(String uuid)
+
+public String getPersonalTimePrefixPlaceholder(String uuid)
+
+public String getPersonalTimeLeftPrefixPlaceholder(String uuid)
 ```
