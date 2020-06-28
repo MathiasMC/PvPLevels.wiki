@@ -25,6 +25,8 @@ public void killstreak(String uuid, Long set)
 
 public String kdr(String uuid)
 
+public String kill_factor(String uuid)
+
 public double xp_progress(String uuid)
 
 public Long xp_required(String uuid)
