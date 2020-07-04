@@ -23,6 +23,10 @@ public Long killstreak(String uuid)
 
 public void killstreak(String uuid, Long set)
 
+public Long coins(String uuid) (coming in version 1.3.2)
+
+public void coins(String uuid, Long set) (coming in version 1.3.2)
+
 public String kdr(String uuid)
 
 public String kill_factor(String uuid)
