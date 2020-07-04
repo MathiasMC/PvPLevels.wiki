@@ -1,0 +1,51 @@
+# How to create an xp group
+
+`type` is an event: zombie, iron_ore, stone, skeleton..
+
+`group` is if you want to have separate event per permission
+
+`name` is the customName of the event it will only target that
+
+`min, max` random between
+
+`permission` the permission the player must have if a player does not have that it will check for the next group
+
+`worlds` (not required) you can remove that if you will enable all worlds
+
+`commands` is run on getting that event (it is not run if player level is found in level-commands)
+
+`level-commands` (not required) separate commands per level
+```
+xp:
+  type:
+    group:
+      name: customName
+      min: 1
+      max: 10
+      permission: permission
+      worlds:
+      - world
+      commands:
+      - 'command'
+      level-commands:
+        1:
+        - 'command'
+```
+
+# XP Lose
+```
+xp:
+  type:
+    group:
+      xp-lose:
+        min: 5
+        max: 20
+        commands:
+          level:
+          - 'command'
+          lose:
+          - 'command'
+```
+
+If you want to lose xp by another event you can use these in the type:
+> block_explosion, contact, cramming, custom, dragon_breath, drowning, dryout, entity_attack, entity_explosion, entity_sweep_attack, fall, falling_block, fire, fire_tick, fly_into_wall, hot_floor, lava, lightning, magic, melting, poison, projectile, starvation, suffocation, suicide, thorns, void, wither, all
