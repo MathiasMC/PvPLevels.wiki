@@ -70,3 +70,8 @@ xp:
             lores:
             - ''
 ```
+Give items with name and lore or use any other plugin
+```
+/pvplevels item set <slot> <true, false override> <player> <item> <amount> <name\nlore\nlore2>
+/pvplevels item add <player> <item> <amount> <name\nlore\nlore2>
+```
