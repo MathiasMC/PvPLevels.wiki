@@ -61,17 +61,27 @@ xp:
             name: '&eIron Sword'
             lores:
             - '&aTest lore'
+            - '&aTest lore 2'
           wooden_sword:
             name: '&eWooden Sword'
             lores:
             - '&aTest lore'
+            - '&aTest lore 2'
           diamond_pickaxe:
             name: '&eDiamond Pickaxe'
             lores:
             - '&aTest lore'
+            - '&aTest lore 2'
 ```
 Give items with name and lore or use any other plugin
 ```
 /pvplevels item set <slot> <true, false override> <player> <item> <amount> <name\nlore\nlore2>
 /pvplevels item add <player> <item> <amount> <name\nlore\nlore2>
+```
+
+Example:
+```
+/pvplevels item add <player> iron_sword 1 &eIron Sword\n&aTest lore\n&aTest lore 2
+/pvplevels item add <player> wooden_sword 1 &eWooden Sword\n&aTest lore\n&aTest lore 2
+/pvplevels item add <player> diamond_pickaxe 1 &eDiamond Pickaxe\n&aTest lore\n&aTest lore 2
 ```
