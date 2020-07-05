@@ -60,15 +60,15 @@ xp:
           iron_sword:
             name: '&eIron Sword'
             lores:
-            - ''
+            - '&aTest lore'
           wooden_sword:
             name: '&eWooden Sword'
             lores:
-            - ''
+            - '&aTest lore'
           diamond_pickaxe:
             name: '&eDiamond Pickaxe'
             lores:
-            - ''
+            - '&aTest lore'
 ```
 Give items with name and lore or use any other plugin
 ```
