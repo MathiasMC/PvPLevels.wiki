@@ -1,8 +1,8 @@
 ```
-/pvplevels item set <slot> <true, false override> <player> <item> <amount> <name\nlore\nlore2> (coming in version 1.3.3)
+/pvplevels item set <slot> <true, false override> <player> <item> <amount> <name\nlore\nlore2>
 /pvplevels boosters give <player> <global-personal> <booster 0.0> <time>
 /pvplevels set/add/remove kills/deaths/xp/level <player> <amount>
-/pvplevels item add <player> <item> <amount> <name\nlore\nlore2> (coming in version 1.3.3)
+/pvplevels item add <player> <item> <amount> <name\nlore\nlore2>
 /pvplevels coins set/add/remove <player> <amount>
 /pvplevels broadcast <null/permission> <text>
 /pvplevels gui open <fileName> <player>
@@ -36,9 +36,9 @@ pvplevels.command.coins
 pvplevels.command.coins.set
 pvplevels.command.coins.add
 pvplevels.command.coins.remove
-pvplevels.command.item (coming in version 1.3.3)
-pvplevels.command.item.add (coming in version 1.3.3)
-pvplevels.command.item.set (coming in version 1.3.3)
+pvplevels.command.item
+pvplevels.command.item.add
+pvplevels.command.item.set
 pvplevels.command.boosters
 pvplevels.command.boosters.give
 pvplevels.command.gui
