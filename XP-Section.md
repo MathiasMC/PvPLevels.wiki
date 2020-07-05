@@ -62,7 +62,11 @@ xp:
             lores:
             - ''
           wooden_sword:
-            name: '&eWooden sword'
+            name: '&eWooden Sword'
+            lores:
+            - ''
+          diamond_pickaxe:
+            name: '&eDiamond Pickaxe'
             lores:
             - ''
 ```
