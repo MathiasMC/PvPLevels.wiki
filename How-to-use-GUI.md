@@ -11,7 +11,9 @@ settings:
 # Add items
 To add items you can use
 
-commands is run every time you click on that item
+`COMMANDS` is run every time you click on that item
+
+`MATERIAL` `'1:0'` format is used if the server version is 1.12 and below (from 1.13 and up you can use `'DIRT'`)
 ```
 example:
   NAME: 'example'
@@ -33,7 +35,7 @@ CLOSE, GLOW, PLAYERSKULL
 # Require level to open gui
 To require a level you can use
 
-amount is the level you has to be
+`amount` is the level you has to be
 ```
 settings:
   name: 'example'
