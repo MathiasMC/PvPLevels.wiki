@@ -36,9 +36,9 @@ pvplevels.command.coins
 pvplevels.command.coins.set
 pvplevels.command.coins.add
 pvplevels.command.coins.remove
-pvplevels.command.item
-pvplevels.command.item.add
-pvplevels.command.item.set
+pvplevels.command.item (coming in version 1.3.3)
+pvplevels.command.item.add (coming in version 1.3.3)
+pvplevels.command.item.set (coming in version 1.3.3)
 pvplevels.command.boosters
 pvplevels.command.boosters.give
 pvplevels.command.gui
