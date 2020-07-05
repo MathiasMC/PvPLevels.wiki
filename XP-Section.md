@@ -50,7 +50,7 @@ xp:
 If you want to lose xp by another event you can use these in the type:
 > block_explosion, contact, cramming, custom, dragon_breath, drowning, dryout, entity_attack, entity_explosion, entity_sweep_attack, fall, falling_block, fire, fire_tick, fly_into_wall, hot_floor, lava, lightning, magic, melting, poison, projectile, starvation, suffocation, suicide, thorns, void, wither, all
 
-# Require specific items to get xp (Supports PlaceholderAPI) (Coming in version 1.3.3)
+# Require specific items to get xp (Supports PlaceholderAPI)
 ```
 xp:
   type:
