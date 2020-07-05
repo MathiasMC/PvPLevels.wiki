@@ -80,8 +80,11 @@ Give items with name and lore or use any other plugin
 ```
 
 Example:
+
+If you are using server version 1.12 and below you will need to use ID
+
 ```
-/pvplevels item add <player> iron_sword 1 &eIron Sword\n&aTest lore\n&aTest lore 2
-/pvplevels item add <player> wooden_sword 1 &eWooden Sword\n&aTest lore\n&aTest lore 2
-/pvplevels item add <player> diamond_pickaxe 1 &eDiamond Pickaxe\n&aTest lore\n&aTest lore 2
+/pvplevels item add <player> (iron_sword, 267:0) 1 &eIron Sword\n&aTest lore\n&aTest lore 2
+/pvplevels item add <player> (wooden_sword, 268:0) 1 &eWooden Sword\n&aTest lore\n&aTest lore 2
+/pvplevels item add <player> (diamond_pickaxe, 278:0) 1 &eDiamond Pickaxe\n&aTest lore\n&aTest lore 2
 ```
