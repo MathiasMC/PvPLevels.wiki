@@ -26,6 +26,7 @@ PvPLevels:
 pvplevels.command
 pvplevels.command.help
 pvplevels.command.wand (coming in version 1.3.5)
+pvplevels.wand.use (coming in version 1.3.5)
 pvplevels.command.reload
 pvplevels.command.broadcast
 pvplevels.command.message
