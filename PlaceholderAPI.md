@@ -27,6 +27,19 @@
 %pvplevels_time%
 %pvplevels_date%
 
+%pvplevels_helmet_remaining_durability%
+%pvplevels_helmet_max_durability%
+%pvplevels_chestplate_remaining_durability%
+%pvplevels_chestplate_max_durability%
+%pvplevels_leggings_remaining_durability%
+%pvplevels_leggings_max_durability%
+%pvplevels_boots_remaining_durability%
+%pvplevels_boots_max_durability%
+%pvplevels_item_in_mainhand_remaining_durability%
+%pvplevels_item_in_mainhand_max_durability%
+%pvplevels_item_in_offhand_remaining_durability%
+%pvplevels_item_in_offhand_max_durability%
+
 * = 1-10
 %pvplevels_top_*_kills_name%
 %pvplevels_top_*_kills%
