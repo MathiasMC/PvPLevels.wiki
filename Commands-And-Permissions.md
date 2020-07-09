@@ -5,7 +5,7 @@
 /pvplevels item add <player> <item> <amount> <name\nlore\nlore2>
 /pvplevels coins set/add/remove <player> <amount>
 /pvplevels broadcast <null/permission> <text>
-/pvplevels zone set entityName zoneName (coming in version 1.3.5)
+/pvplevels zone set <typeName> <zoneName> (coming in version 1.3.5)
 /pvplevels gui open <fileName> <player>
 /pvplevels player get <xpType> <player>
 /pvplevels player lose <xpType> <player>
