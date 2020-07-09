@@ -18,12 +18,14 @@
 /pvpshop <player>
 /pvplevels reload
 /pvplevels save
+/pvplevels wand (coming in version 1.3.5)
 /pvplevels help
 
 Permissions:
 PvPLevels:
 pvplevels.command
 pvplevels.command.help
+pvplevels.command.wand (coming in version 1.3.5)
 pvplevels.command.reload
 pvplevels.command.broadcast
 pvplevels.command.message
