@@ -5,6 +5,7 @@
 /pvplevels item add <player> <item> <amount> <name\nlore\nlore2>
 /pvplevels coins set/add/remove <player> <amount>
 /pvplevels broadcast <null/permission> <text>
+/pvplevels zone set entityName zoneName (coming in version 1.3.5)
 /pvplevels gui open <fileName> <player>
 /pvplevels player get <xpType> <player>
 /pvplevels player lose <xpType> <player>
@@ -27,6 +28,8 @@ pvplevels.command
 pvplevels.command.help
 pvplevels.command.wand (coming in version 1.3.5)
 pvplevels.wand.use (coming in version 1.3.5)
+pvplevels.command.zone (coming in version 1.3.5)
+pvplevels.command.zone.set (coming in version 1.3.5)
 pvplevels.command.reload
 pvplevels.command.broadcast
 pvplevels.command.message
