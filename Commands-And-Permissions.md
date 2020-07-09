@@ -5,7 +5,7 @@
 /pvplevels item add <player> <item> <amount> <name\nlore\nlore2>
 /pvplevels coins set/add/remove <player> <amount>
 /pvplevels broadcast <null/permission> <text>
-/pvplevels zone set <typeName> <zoneName> (coming in version 1.3.5)
+/pvplevels zone set <typeName> <zoneName>
 /pvplevels gui open <fileName> <player>
 /pvplevels player get <xpType> <player>
 /pvplevels player lose <xpType> <player>
@@ -19,17 +19,17 @@
 /pvpshop <player>
 /pvplevels reload
 /pvplevels save
-/pvplevels wand (coming in version 1.3.5)
+/pvplevels wand
 /pvplevels help
 
 Permissions:
 PvPLevels:
 pvplevels.command
 pvplevels.command.help
-pvplevels.command.wand (coming in version 1.3.5)
-pvplevels.wand.use (coming in version 1.3.5)
-pvplevels.command.zone (coming in version 1.3.5)
-pvplevels.command.zone.set (coming in version 1.3.5)
+pvplevels.command.wand
+pvplevels.wand.use
+pvplevels.command.zone
+pvplevels.command.zone.set
 pvplevels.command.reload
 pvplevels.command.broadcast
 pvplevels.command.message
