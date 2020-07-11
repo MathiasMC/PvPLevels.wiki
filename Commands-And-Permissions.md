@@ -79,4 +79,6 @@ pvplevels.command.pvptop.kills
 pvplevels.command.pvptop.deaths
 pvplevels.command.pvptop.xp
 pvplevels.command.pvptop.level
+pvplevels.command.pvptop.killstreak (Coming in version 1.3.8)
+pvplevels.command.pvptop.killstreak_top (Coming in version 1.3.8)
 ```
