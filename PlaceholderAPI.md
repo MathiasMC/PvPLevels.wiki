@@ -8,6 +8,7 @@
 %pvplevels_killstreak%
 %pvplevels_coins%
 %pvplevels_xp_required%
+%pvplevels_xp_required_next% (Coming in version 1.3.8)
 %pvplevels_xp_progress%
 %pvplevels_xp_progress_style%
 %pvplevels_group%
