@@ -49,9 +49,9 @@ public void save(String uuid)
 
 public Set<String> list()
 
-public String getTopValue(String type, int number, boolean key)
+public String getTopValue(String type, int number, boolean key, boolean reverse)
 
-public LinkedHashMap getTopMap(String type)
+public LinkedHashMap getTopMap(String type, boolean reverse)
 
 public Double getPersonalBooster(String uuid)
 
