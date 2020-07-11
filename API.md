@@ -33,7 +33,7 @@ public String kill_factor(String uuid)
 
 public double xp_progress(String uuid)
 
-public Long xp_required(String uuid)
+public Long xp_required(String uuid, boolean next)
 
 public String xp_progress_style(String uuid)
 
