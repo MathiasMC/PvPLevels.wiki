@@ -52,6 +52,6 @@
 %pvplevels_top_*_level%
 %pvplevels_top_*_killstreak_name%
 %pvplevels_top_*_killstreak%
-%pvplevels_top_*_killstreak_top_name% (Coming in version 1.3.8)
-%pvplevels_top_*_killstreak_top% (Coming in version 1.3.8)
+%pvplevels_top_*_killstreak_top_name%
+%pvplevels_top_*_killstreak_top%
 ```
