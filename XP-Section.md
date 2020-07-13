@@ -6,7 +6,7 @@
 
 `name` is the name of the placeholder when you get xp
 
-`customName` is if it should target only that customName of an type (PlaceholderAPI Support) (Coming in version 1.4.0)
+`customName` is if it should target only that customName of an type (PlaceholderAPI Support)
 
 `min, max` random between
 
