@@ -4,7 +4,9 @@
 
 `group` is if you want to have separate event per permission
 
-`name` is the customName of the event it will only target that
+`name` is the name of the placeholder when you get xp
+
+`customName` is if it should target only that customName of an type (PlaceholderAPI Support) (Coming in version 1.4.0)
 
 `min, max` random between
 
