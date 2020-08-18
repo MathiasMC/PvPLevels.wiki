@@ -1,3 +1,65 @@
+# Command permissions
+
+**Main plugin command:** `/pvplevels`, `/pvpl`.
+
+> `pvplevels`<br>
+> Description: Main command permission node.<br>
+> **Note:** Without this node, there will be no access to any command.
+
+## Player commands
+
+> `pvplevels.player.*`<br>
+> Description: Access to all player commands.
+
+> `/pvplevels help`<br>
+> `pvplevels.player.help`<br>
+> Description: Opens help page.
+
+> `/pvplevels profiles`<br>
+> `pvplevels.player.profiles`<br>
+> Description: Opens GUI with player statistics.
+
+> `/pvplevels profiles`<br>
+> `pvplevels.player.profiles`<br>
+> Description: Opens GUI with player statistics.
+
+## Admin commands
+
+> `pvplevels.admin.*`<br>
+> Description: Access to all admin commands.
+
+> `/pvplevels reload`<br>
+> `pvplevels.admin.reload`<br>
+> Description: Reload plugin configuration.
+
+> `/pvplevels save`<br>
+> `pvplevels.admin.save`<br>
+> Description: Saves cached data to the database.
+
+> `/pvplevels admin`<br>
+> `pvplevels.admin.admin`<br>
+> Description: Opens admin GUI.
+
+> `/pvplevels group set/reset <player> <group> `<br>
+> `pvplevels.admin.group`<br>
+> Description: Assigns/resets a player group.<br>
+**Note:** The group must be preconfigured in `config.yml` and `levels.yml`.
+
+> `/pvplevels message <player> <message>`<br>
+> `pvplevels.admin.message`<br>
+> Description: Sends a message to a player.
+
+> `/pvplevels actionbar <player> <time> <text>`<br>
+> `pvplevels.admin.actionbar`<br>
+> Description: Sends a actionbar message to a player.<br>
+> `time` - defines display time in seconds.
+
+> `/pvplevels broadcast null/<permission> <message>`<br>
+> `pvplevels.admin.broadcast`<br>
+> Description: Sends a broadcast message.<br>
+> `null` - for all players.<br>
+> `permission` - only players with a specific permission node will see the message.
+
 ```
 /pvplevels item set <slot> <true, false override> <player> <item> <amount> <name\nlore\nlore2>
 /pvplevels boosters give <player> <global-personal> <booster 0.0> <time>
