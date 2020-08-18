@@ -6,6 +6,9 @@
 > Description: Main command permission node.<br>
 > **Note:** Without this node, there will be no access to any command.
 
+> `pvplevels.*`<br>
+> Description: Full access.
+
 ## Player commands
 
 > `pvplevels.player.*`<br>
@@ -14,10 +17,6 @@
 > `/pvplevels help`<br>
 > `pvplevels.player.help`<br>
 > Description: Opens help page.
-
-> `/pvplevels profiles`<br>
-> `pvplevels.player.profiles`<br>
-> Description: Opens GUI with player statistics.
 
 > `/pvplevels profiles`<br>
 > `pvplevels.player.profiles`<br>
