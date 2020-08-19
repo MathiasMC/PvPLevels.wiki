@@ -2,6 +2,8 @@
 
 **Main plugin command:** `/pvplevels`, `/pvpl`.
 
+`<>` - required, `()` - optional.
+
 > `pvplevels`<br>
 > Description: Main command permission node.<br>
 > **Note:** Without this node, there will be no access to any command.
@@ -22,6 +24,14 @@
 > `pvplevels.player.profiles`<br>
 > Description: Opens GUI with player statistics.
 
+> `/pvplevels stats (player)`<br>
+> `pvplevels.player.stats`<br>
+> Description: Displays own or other player statistics.
+
+> `/pvplevels top kills/deaths/level/xp/killstreak/killstreak_top/kill_factor`<br>
+> `pvplevels.player.top`<br>
+> Description: Displays TOP players.
+
 ## Admin commands
 
 > `pvplevels.admin.*`<br>
@@ -38,6 +48,14 @@
 > `/pvplevels admin`<br>
 > `pvplevels.admin.admin`<br>
 > Description: Opens admin GUI.
+
+> `/pvplevels xp <player> (+/-)<amount>`<br>
+> `pvplevels.admin.xp`<br>
+> Description: Adds/removes/sets XP to a player.
+
+> `/pvplevels level <player> (+/-)<amount>`<br>
+> `pvplevels.admin.xp`<br>
+> Description: Adds/removes/sets level to a player.
 
 > `/pvplevels group set/reset <player> <group> `<br>
 > `pvplevels.admin.group`<br>
