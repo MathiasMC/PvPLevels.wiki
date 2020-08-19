@@ -1,3 +1,54 @@
+> `%pvplevels_kills%`<br>
+> Description: Returns amount of kills.
+
+> `%pvplevels_deaths%`<br>
+> Description: Returns amount of deaths.
+
+> `%pvplevels_xp%`<br>
+> Description: Returns amount of XP.
+
+> `%pvplevels_level%`<br>
+> Description: Returns player's level.
+
+> `%pvplevels_kdr%`<br>
+> Description: Returns player's kills/deaths ratio.
+
+> `%pvplevels_kill_factor%`<br>
+> Description: Returns player's killer factor.
+
+> `%pvplevels_killstreak%`<br>
+> Description: Returns player's current killstreak.
+
+> `%pvplevels_killstreak_top%`<br>
+> Description: Returns player's best killstreak.
+
+> `%pvplevels_xp_required%`<br>
+> Description: Returns amount of XP needed to get the next level.
+
+> `%pvplevels_xp_required_next%`<br>
+> Description: Returns amount of XP that is not enough to get the next level.
+
+> `%pvplevels_xp_progress%`<br>
+> Description: Returns progress in %.
+
+> `%pvplevels_xp_progress_style%`<br>
+> Description: Returns progress bar.
+
+> `%pvplevels_group%`<br>
+> Description: Returns current player's group.
+
+> `%pvplevels_group%`<br>
+> Description: Returns current player's group from database.
+
+> `%pvplevels_level_group%`<br>
+> Description: Returns current player's level group.
+
+> `%pvplevels_level_prefix%`<br>
+> Description: Returns current player's level prefix.
+
+> `%pvplevels_level_suffix%`<br>
+> Description: Returns current player's level suffix.
+
 ```
 %pvplevels_kills%
 %pvplevels_deaths%
