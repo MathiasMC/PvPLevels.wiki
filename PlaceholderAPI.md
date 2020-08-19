@@ -65,7 +65,7 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > Description: Returns player's name of TOP players by deaths.<br>
 > `number` is 1-10.
 
-> `%pvplevels_top_<number>_deaths`<br>
+> `%pvplevels_top_<number>_deaths%`<br>
 > Description: Returns deaths amount of player of TOP players by deaths.<br>
 > `number` is 1-10.
 
@@ -73,7 +73,7 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > Description: Returns player's name of TOP players by XP.<br>
 > `number` is 1-10.
 
-> `%pvplevels_top_<number>_xp`<br>
+> `%pvplevels_top_<number>_xp%`<br>
 > Description: Returns XP amount of player of TOP players by deaths.<br>
 > `number` is 1-10.
 
@@ -81,7 +81,7 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > Description: Returns player's name of TOP players by level.<br>
 > `number` is 1-10.
 
-> `%pvplevels_top_<number>_level`<br>
+> `%pvplevels_top_<number>_level%`<br>
 > Description: Returns level of player of TOP players by deaths.<br>
 > `number` is 1-10.
 
@@ -89,7 +89,7 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > Description: Returns player's name of TOP players by killstreak.<br>
 > `number` is 1-10.
 
-> `%pvplevels_top_<number>_killstreak`<br>
+> `%pvplevels_top_<number>_killstreak%`<br>
 > Description: Returns killstreak of player of TOP players by killstreak.<br>
 > `number` is 1-10.
 
@@ -97,6 +97,42 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > Description: Returns player's name of TOP players by best killstreak.<br>
 > `number` is 1-10.
 
-> `%pvplevels_top_<number>_killstreak_top`<br>
+> `%pvplevels_top_<number>_killstreak_top%`<br>
 > Description: Returns best killstreak of player of TOP players by best killstreak.<br>
 > `number` is 1-10.
+
+> `%pvplevels_helmet_remaining_durability%`<br>
+> Description: Returns remaining durability of item in helmet slot.
+
+> `%pvplevels_helmet_max_durability%`<br>
+> Description: Returns max durability of item in helmet slot.
+
+> `%pvplevels_chestplate_remaining_durability%`<br>
+> Description: Returns remaining durability of item in chestplate slot.
+
+> `%pvplevels_chestplate_max_durability%`<br>
+> Description: Returns max durability of item in chestplate slot.
+
+> `%pvplevels_leggings_remaining_durability%`<br>
+> Description: Returns remaining durability of item in leggings slot.
+
+> `%pvplevels_leggings_max_durability%`<br>
+> Description: Returns max durability of item in leggings slot.
+
+> `%pvplevels_boots_remaining_durability%`<br>
+> Description: Returns remaining durability of item in boots slot.
+
+> `%pvplevels_boots_max_durability%`<br>
+> Description: Returns max durability of item in boots slot.
+
+> `%pvplevels_item_in_mainhand_remaining_durability%`<br>
+> Description: Returns remaining durability of item in mainhand.
+
+> `%pvplevels_item_in_mainhand_max_durability%`<br>
+> Description: Returns max durability of item in mainhand.
+
+> `%pvplevels_item_in_offhand_remaining_durability%`<br>
+> Description: Returns remaining durability of item in offhand.
+
+> `%pvplevels_item_in_offhand_max_durability%`<br>
+> Description: Returns max durability of item in offhand.
