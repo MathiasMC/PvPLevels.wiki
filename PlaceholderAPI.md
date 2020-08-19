@@ -1,3 +1,7 @@
+To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+
+## Placeholders
+
 > `%pvplevels_kills%`<br>
 > Description: Returns amount of kills.
 
@@ -35,13 +39,13 @@
 > Description: Returns progress bar.
 
 > `%pvplevels_group%`<br>
-> Description: Returns current player's group.
-
-> `%pvplevels_group%`<br>
 > Description: Returns current player's group from database.
 
 > `%pvplevels_level_group%`<br>
 > Description: Returns current player's level group.
+
+> `%pvplevels_group_to%`<br>
+> Description: Returns next player's level group.
 
 > `%pvplevels_level_prefix%`<br>
 > Description: Returns current player's level prefix.
@@ -49,60 +53,50 @@
 > `%pvplevels_level_suffix%`<br>
 > Description: Returns current player's level suffix.
 
-```
-%pvplevels_kills%
-%pvplevels_deaths%
-%pvplevels_xp%
-%pvplevels_level%
-%pvplevels_kdr%
-%pvplevels_kill_factor%
-%pvplevels_killstreak%
-%pvplevels_coins%
-%pvplevels_xp_required%
-%pvplevels_xp_required_next%
-%pvplevels_xp_progress%
-%pvplevels_xp_progress_style%
-%pvplevels_group%
-%pvplevels_group_to%
-%pvplevels_prefix%
-%pvplevels_global_booster%
-%pvplevels_global_booster_name%
-%pvplevels_global_booster_time%
-%pvplevels_global_booster_time_left%
-%pvplevels_global_booster_time_prefix%
-%pvplevels_global_booster_time_left_prefix%
-%pvplevels_personal_booster%
-%pvplevels_personal_booster_time%
-%pvplevels_personal_booster_time_left%
-%pvplevels_personal_booster_time_prefix%
-%pvplevels_personal_booster_time_left_prefix%
-%pvplevels_time%
-%pvplevels_date%
+> `%pvplevels_top_<number>_kills_name%`<br>
+> Description: Returns player's name of TOP players by kills.<br>
+> `number` is 1-10.
 
-%pvplevels_helmet_remaining_durability%
-%pvplevels_helmet_max_durability%
-%pvplevels_chestplate_remaining_durability%
-%pvplevels_chestplate_max_durability%
-%pvplevels_leggings_remaining_durability%
-%pvplevels_leggings_max_durability%
-%pvplevels_boots_remaining_durability%
-%pvplevels_boots_max_durability%
-%pvplevels_item_in_mainhand_remaining_durability%
-%pvplevels_item_in_mainhand_max_durability%
-%pvplevels_item_in_offhand_remaining_durability%
-%pvplevels_item_in_offhand_max_durability%
+> `%pvplevels_top_<number>_kills%`<br>
+> Description: Returns kills amount of player of TOP players by kills.<br>
+> `number` is 1-10.
 
-* = 1-10
-%pvplevels_top_*_kills_name%
-%pvplevels_top_*_kills%
-%pvplevels_top_*_deaths_name%
-%pvplevels_deaths_*_kills%
-%pvplevels_top_*_xp_name%
-%pvplevels_top_*_xp%
-%pvplevels_top_*_level_name%
-%pvplevels_top_*_level%
-%pvplevels_top_*_killstreak_name%
-%pvplevels_top_*_killstreak%
-%pvplevels_top_*_killstreak_top_name%
-%pvplevels_top_*_killstreak_top%
-```
+> `%pvplevels_top_<number>_deaths_name%`<br>
+> Description: Returns player's name of TOP players by deaths.<br>
+> `number` is 1-10.
+
+> `%pvplevels_top_<number>_deaths`<br>
+> Description: Returns deaths amount of player of TOP players by deaths.<br>
+> `number` is 1-10.
+
+> `%pvplevels_top_<number>_xp_name%`<br>
+> Description: Returns player's name of TOP players by XP.<br>
+> `number` is 1-10.
+
+> `%pvplevels_top_<number>_xp`<br>
+> Description: Returns XP amount of player of TOP players by deaths.<br>
+> `number` is 1-10.
+
+> `%pvplevels_top_<number>_level_name%`<br>
+> Description: Returns player's name of TOP players by level.<br>
+> `number` is 1-10.
+
+> `%pvplevels_top_<number>_level`<br>
+> Description: Returns level of player of TOP players by deaths.<br>
+> `number` is 1-10.
+
+> `%pvplevels_top_<number>_killstreak_name%`<br>
+> Description: Returns player's name of TOP players by killstreak.<br>
+> `number` is 1-10.
+
+> `%pvplevels_top_<number>_killstreak`<br>
+> Description: Returns killstreak of player of TOP players by killstreak.<br>
+> `number` is 1-10.
+
+> `%pvplevels_top_<number>_killstreak_top_name%`<br>
+> Description: Returns player's name of TOP players by best killstreak.<br>
+> `number` is 1-10.
+
+> `%pvplevels_top_<number>_killstreak_top`<br>
+> Description: Returns best killstreak of player of TOP players by best killstreak.<br>
+> `number` is 1-10.
