@@ -3,7 +3,6 @@
 You can access the api with ```PvPLevelsAPI pvplevels = new PvPLevelsAPI();```
 
 ```
-public Long kills(String uuid)
 
 PlayerConnect playerConnect = pvplevels.getPlayerConnect(uuid); # Current player class
 
