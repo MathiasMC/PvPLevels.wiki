@@ -49,6 +49,13 @@
 > `pvplevels.admin.admin`<br>
 > Description: Opens admin GUI.
 
+> `/pvplevels multiplier <player> <multiplier value> <time>`<br>
+> `pvplevels.admin.multiplier`<br>
+> Description: Sets XP multiplier to a player.<br>
+> `multiplier value` - must be >1 one decimal can be used.<br>
+> `time` - time in second.<br>
+> **Note:** the timer is stopped and saved when a player is disconnected or the server is turned off.
+
 > `/pvplevels xp <player> (+/-)<amount>`<br>
 > `pvplevels.admin.xp`<br>
 > Description: Adds/removes/sets XP to a player.
