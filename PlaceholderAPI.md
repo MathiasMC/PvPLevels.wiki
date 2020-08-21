@@ -53,6 +53,15 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > `%pvplevels_level_suffix%`<br>
 > Description: Returns current player's level suffix.
 
+> `%pvplevels_multiplier%`<br>
+> Description: Returns value of current player's multiplier.
+
+> `%pvplevels_multiplier_time%`<br>
+> Description: Returns duration of current player's multiplier.
+
+> `%pvplevels_multiplier_time_left%`<br>
+> Description: Returns remaining duration of current player's multiplier.
+
 > `%pvplevels_top_<number>_kills_name%`<br>
 > Description: Returns player's name of TOP players by kills.<br>
 > `number` is 1-10.
