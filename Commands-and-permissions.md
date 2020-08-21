@@ -28,7 +28,7 @@
 > `pvplevels.player.stats`<br>
 > Description: Displays own or other player statistics.
 
-> `/pvplevels top kills/deaths/level/xp/killstreak/killstreak_top/kill_factor`<br>
+> `/pvplevels top kills/deaths/level/xp/killstreak/killstreak_top`<br>
 > `pvplevels.player.top`<br>
 > Description: Displays TOP players.
 
