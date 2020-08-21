@@ -52,7 +52,7 @@
 > `/pvplevels multiplier <player> <multiplier value> <time>`<br>
 > `pvplevels.admin.multiplier`<br>
 > Description: Sets XP multiplier to a player.<br>
-> `multiplier value` - must be >0, one decimal can be used. If <0 then XP gain will be reduced.<br>
+> `multiplier value` - must be >0, one decimal can be used. If <1 then XP gain will be reduced.<br>
 > `time` - time in second.<br>
 > **Note:** the timer is stopped and saved when a player is disconnected or the server is turned off.
 
