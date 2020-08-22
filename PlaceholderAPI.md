@@ -36,7 +36,10 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > Description: Returns progress in %.
 
 > `%pvplevels_xp_progress_style%`<br>
-> Description: Returns progress bar.
+> Description: Returns progress bar, predefined in config.
+
+> `%pvplevels_xp_progress_style_2%`<br>
+> Description: Returns progress bar 2, predefined in config.
 
 > `%pvplevels_group%`<br>
 > Description: Returns current player's group from database.
