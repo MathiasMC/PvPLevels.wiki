@@ -61,11 +61,11 @@
 > Description: Adds/removes/sets XP to a player.
 
 > `/pvplevels level <player> (+/-)<amount>`<br>
-> `pvplevels.admin.xp`<br>
+> `pvplevels.admin.level`<br>
 > Description: Adds/removes/sets level to a player.
 
 > `/pvplevels reset deaths/kills/killstreak/level/stats <player> <true/false>`<br>
-> `pvplevels.admin.xp`<br>
+> `pvplevels.admin.reset`<br>
 > Description: Resets player's certain or all stats.<br>
 > `true/false` can be used with `stats` only. If `true` then also player's groups will be reset to default.
 
