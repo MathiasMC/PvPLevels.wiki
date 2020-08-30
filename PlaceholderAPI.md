@@ -14,17 +14,23 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > `%pvplevels_level%`<br>
 > Description: Returns player's level.
 
-> `%pvplevels_kdr%`<br>
-> Description: Returns player's kills/deaths ratio.
-
-> `%pvplevels_kill_factor%`<br>
-> Description: Returns player's killer factor.
+> `%pvplevels_level_next%`<br>
+> Description: Returns player's next level.
 
 > `%pvplevels_killstreak%`<br>
 > Description: Returns player's current killstreak.
 
 > `%pvplevels_killstreak_top%`<br>
 > Description: Returns player's best killstreak.
+
+> `%pvplevels_kdr%`<br>
+> Description: Returns player's kills/deaths ratio.
+
+> `%pvplevels_kill_factor%`<br>
+> Description: Returns player's killer factor.
+
+> `%pvplevels_xp_need%`<br>
+> Description: Returns player's needed xp to next level.
 
 > `%pvplevels_xp_required%`<br>
 > Description: Returns amount of XP needed to get the next level.
@@ -40,6 +46,12 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 
 > `%pvplevels_xp_progress_style_2%`<br>
 > Description: Returns progress bar 2, predefined in config.
+
+> `%pvplevels_time%`<br>
+> Description: Returns players current time (format from config.yml)
+
+> `%pvplevels_date%`<br>
+> Description: Returns players current date (format from config.yml)
 
 > `%pvplevels_group%`<br>
 > Description: Returns current player's group from database.
