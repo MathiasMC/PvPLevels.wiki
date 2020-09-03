@@ -12,4 +12,7 @@ loadPlayerConnect(uuid) # Load an player
 
 unloadPlayerConnect(uuid) #Unload an player
 
+getStatsManager() # Gets the stats class you can pass the playerConnect to get values
+
+getXPManager() # The xp system class
 ```
