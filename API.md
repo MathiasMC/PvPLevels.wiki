@@ -1,18 +1,40 @@
 # API
 
-You can access the api with ```PvPLevelsAPI pvplevels = new PvPLevelsAPI();```
+```java
+PvPLevelsAPI.getInstance().getPlayerConnect(uuid); # Get a PlayerConnect for that uuid if not found will create one
 
+PvPLevelsAPI.getInstance().unloadPlayerConnect(uuid); # Will remove PlayerConnect and create new one when requesting
+
+PvPLevelsAPI.getInstance().updatePlayerConnect(uuid); # Will remove and create new cached PlayerConnect with data from database
+
+PvPLevelsAPI.getInstance().listPlayerConnect(); # List of PlayerConnect
+
+PvPLevelsAPI.getInstance().getXPManager(); # XP Manager
+
+PvPLevelsAPI.getInstance().getKillSessionManager(); # KillSession Manager
+
+PvPLevelsAPI.getInstance().getStatsManager(); # Stats Manager get stats with PlayerConnect
+
+PvPLevelsAPI.getInstance().getPlaceholderManager(); # Placeholder Manager
+
+PvPLevelsAPI.getInstance().getCalculateManager(); # Calculate Manager
+
+PvPLevelsAPI.getInstance().getItemStackManager(); # ItemStack Manager
 ```
 
-PlayerConnect playerConnect = pvplevels.getPlayerConnect(uuid); # Current player class
+## Events
+```java
+PlayerKillEvent (Player get a kill) (Type none)
 
-Set<String> getPlayerConnect() # Returns list of uuid (all loaded players)
+PlayerDeathEvent (Player get a death) (Type none)
 
-loadPlayerConnect(uuid) # Load an player
+PlayerLevelDownEvent (Player level down) (Type none)
 
-unloadPlayerConnect(uuid) #Unload an player
+PlayerLevelUPEvent (Player level up) (Type none)
 
-getStatsManager() # Gets the stats class you can pass the playerConnect to get values
+PlayerLoseXPEvent (Player lose xp) (Type none)
 
-getXPManager() # The xp system class
+PlayerXPEvent (Player get xp) (Type BLOCK, ENTITY)
+
+In some events you can check with Type.BLOCK, ENTITY
 ```
