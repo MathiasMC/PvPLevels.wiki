@@ -37,6 +37,10 @@
 > `pvplevels.admin.*`<br>
 > Description: Access to all admin commands.
 
+> `/pvplevels help`<br>
+> `pvplevels.admin.help`<br>
+> Description: Opens help page.
+
 > `/pvplevels reload`<br>
 > `pvplevels.admin.reload`<br>
 > Description: Reload plugin configuration.
