@@ -26,7 +26,7 @@ PvPLevelsAPI.getInstance().getItemStackManager(); # ItemStack Manager
 ```java
 PlayerKillEvent (Player get a kill) (Type none)
 
-PlayerDeathEvent (Player get a death) (Type none)
+PlayerDeathEvent (Player get a death) (Type none) (getKiller may return null)
 
 PlayerLevelDownEvent (Player level down) (Type none)
 
