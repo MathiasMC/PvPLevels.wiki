@@ -9,6 +9,8 @@ PvPLevelsAPI.getInstance().updatePlayerConnect(uuid); # Will remove and create n
 
 PvPLevelsAPI.getInstance().listPlayerConnect(); # List of PlayerConnect
 
+PvPLevelsAPI.getInstance().getFileUtils(); # File Utils
+
 PvPLevelsAPI.getInstance().getXPManager(); # XP Manager
 
 PvPLevelsAPI.getInstance().getKillSessionManager(); # KillSession Manager
