@@ -93,6 +93,12 @@
 > `null` - for all players.<br>
 > `permission` - only players with a specific permission node will see the message.
 
+> `/pvplevels generate <group> <amount>`<br>
+> `pvplevels.admin.generate`<br>
+> Description: Generate levels using config.yml.<br>
+> `group` - defines group name.<br>
+> `amount` - defines amount of levels to generate.
+
 # Group permission
 
 > `pvplevels.group.<group>`<br>
