@@ -77,6 +77,18 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > `%pvplevels_multiplier_time_left%`<br>
 > Description: Returns remaining duration of current player's multiplier.
 
+> `%pvplevels_xp_type%`<br>
+> Description: Returns type you killed or lost xp.
+
+> `%pvplevels_xp_get%`<br>
+> Description: Returns last got xp.
+
+> `%pvplevels_xp_lost%`<br>
+> Description: Returns last lost xp.
+
+> `%pvplevels_xp_item%`<br>
+> Description: Returns last item boost xp.
+
 > `%pvplevels_top_<number>_kills_name%`<br>
 > Description: Returns player's name of TOP players by kills.<br>
 > `number` is 1-10.
