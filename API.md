@@ -30,17 +30,19 @@ PvPLevelsAPI.getInstance().isDebug(); # Returns boolean (if debug enabled)
 
 ## Events
 ```java
-PlayerKillEvent (Player get a kill) (Type none)
+PlayerKillEvent (Player get a kill)
 
-PlayerDeathEvent (Player get a death) (Type none) (getEntity may return null)
+PlayerDeathEvent (Player get a death) (getEntity may return null)
 
-PlayerLevelDownEvent (Player level down) (Type none)
+PlayerLevelDownEvent (Player level down) (getEntity may return null)
 
-PlayerLevelUPEvent (Player level up) (Type none)
+PlayerLevelUPEvent (Player level up) (getEntity may return null)
 
-PlayerLoseXPEvent (Player lose xp) (Type none)
+PlayerLoseXPEvent (Player lose xp) (getEntity may return null)
 
-PlayerXPEvent (Player get xp) (Type BLOCK, ENTITY)
+PlayerXPEvent (Player get xp)
 
-In some events you can check with Type.BLOCK, ENTITY
+PlayerKillStreakEvent (Player get killstreak)
+
+PlayerKillStreakTopEvent (Player get killstreak top)
 ```
