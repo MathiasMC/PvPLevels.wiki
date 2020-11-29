@@ -50,9 +50,6 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > `%pvplevels_time%`<br>
 > Description: Returns players current time (format from config.yml)
 
-> `%pvplevels_date%`<br>
-> Description: Returns players current date (format from config.yml)
-
 > `%pvplevels_group%`<br>
 > Description: Returns current player's group from database.
 
