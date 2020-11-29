@@ -20,10 +20,6 @@
 > `pvplevels.player.help`<br>
 > Description: Opens help page.
 
-> `/pvplevels profiles`<br>
-> `pvplevels.player.profiles`<br>
-> Description: Opens GUI with player statistics.
-
 > `/pvplevels stats (player)`<br>
 > `pvplevels.player.stats`<br>
 > Description: Displays own or other player statistics.
@@ -48,10 +44,6 @@
 > `/pvplevels save`<br>
 > `pvplevels.admin.save`<br>
 > Description: Saves cached data to the database.
-
-> `/pvplevels admin`<br>
-> `pvplevels.admin.admin`<br>
-> Description: Opens admin GUI.
 
 > `/pvplevels multiplier <player> <multiplier value> <time>`<br>
 > `pvplevels.admin.multiplier`<br>
