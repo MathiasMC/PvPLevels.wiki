@@ -23,7 +23,9 @@ PvPLevelsAPI.getInstance().getPlaceholderManager(); # Placeholder Manager
 
 PvPLevelsAPI.getInstance().getCalculateManager(); # Calculate Manager
 
-PvPLevelsAPI.getInstance().getItemStackManager(); # ItemStack Manager
+PvPLevelsAPI.getInstance().getStartLevel(); # Returns start level
+
+PvPLevelsAPI.getInstance().isDebug(); # Returns boolean (if debug enabled)
 ```
 
 ## Events
