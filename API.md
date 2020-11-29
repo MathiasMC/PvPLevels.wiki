@@ -7,6 +7,8 @@ PvPLevelsAPI.getInstance().unloadPlayerConnect(uuid); # Will remove PlayerConnec
 
 PvPLevelsAPI.getInstance().updatePlayerConnect(uuid); # Will remove and create new cached PlayerConnect with data from database
 
+PvPLevelsAPI.getInstance().deletePlayerConnect(uuid); # Will delete the data from the database (remember to unload the PlayerConnect)
+
 PvPLevelsAPI.getInstance().listPlayerConnect(); # List of PlayerConnect
 
 PvPLevelsAPI.getInstance().getFileUtils(); # File Utils
