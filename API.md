@@ -38,9 +38,9 @@ PlayerLevelDownEvent (Player level down) (getEntity may return null)
 
 PlayerLevelUPEvent (Player level up) (getEntity may return null)
 
-PlayerLoseXPEvent (Player lose xp) (getEntity may return null)
+playerLostXPEvent (Player lose xp) (getEntity may return null)
 
-PlayerXPEvent (Player get xp)
+PlayerGetXPEvent (Player get xp)
 
 PlayerKillStreakEvent (Player get killstreak)
 
