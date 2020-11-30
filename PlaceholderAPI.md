@@ -56,23 +56,11 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > `%pvplevels_level_group%`<br>
 > Description: Returns current player's level group.
 
-> `%pvplevels_group_to%`<br>
-> Description: Returns next player's level group.
-
 > `%pvplevels_level_prefix%`<br>
 > Description: Returns current player's level prefix.
 
 > `%pvplevels_level_suffix%`<br>
 > Description: Returns current player's level suffix.
-
-> `%pvplevels_multiplier%`<br>
-> Description: Returns value of current player's multiplier.
-
-> `%pvplevels_multiplier_time%`<br>
-> Description: Returns duration of current player's multiplier.
-
-> `%pvplevels_multiplier_time_left%`<br>
-> Description: Returns remaining duration of current player's multiplier.
 
 > `%pvplevels_xp_type%`<br>
 > Description: Returns type you killed or lost xp.
@@ -85,6 +73,15 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 
 > `%pvplevels_xp_item%`<br>
 > Description: Returns last item boost xp.
+
+> `%pvplevels_multiplier%`<br>
+> Description: Returns value of current player's multiplier.
+
+> `%pvplevels_multiplier_time%`<br>
+> Description: Returns duration of current player's multiplier.
+
+> `%pvplevels_multiplier_time_left%`<br>
+> Description: Returns remaining duration of current player's multiplier.
 
 > `%pvplevels_top_<number>_kills_name%`<br>
 > Description: Returns player's name of TOP players by kills.<br>
