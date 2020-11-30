@@ -68,9 +68,9 @@ generate:
 
     # If under or equal percent use that for inserting. (you can add more if you want) (Must contain 100)
     100:
-      prefix: '&7[&b{group}&7] &7[&b{level}&7]'
+      prefix: ''
       suffix: ''
-      group: 'Pro'
+      group: ''
       execute: '{group}'
 
   get:
@@ -99,7 +99,7 @@ generate:
 
 # Medium setup
 
-If level is not found in levels it uses the default up and down above for insert
+If level is not found in levels it uses the default up and down executor
 
 ```yaml
 generate section same as Easy setup only add the levels section:
