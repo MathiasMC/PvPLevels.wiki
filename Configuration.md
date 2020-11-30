@@ -1,3 +1,4 @@
+ * [Before setup](#before-setup)
  * [Easy setup (same commands for all levels)](#easy-setup)
  * [Medium setup (per level commands and using common message for get xp)](#medium-setup)
  * [Advanced setup (setup levels by you, how the xp system works)](#advanced-setup)
@@ -12,7 +13,7 @@
 
 **Confirm by using the console:** `/pvplevels generate confirm`
 
-### Before setup the level system:
+### Before setup:
 
 ---
 **Start level**<br>
@@ -101,52 +102,7 @@ generate:
 If level is not found in levels it uses the default up and down above for insert
 
 ```yaml
-generate section:
-
-# Generate command
-generate:
-  # Set to false if you have a level setup finished so you cannot by accident erase the levels.yml
-  use: true
-
-  # Start xp of level system
-  start: 75
-
-  # This is for {random} placeholder
-  # You can also use [min_max] to calculate random number while calculations is running.
-  random:
-    min: 1
-    max: 2
-
-  # The math used to calculate xp
-  math: '{lastXP} + [50_800] * {random}.{level}'
-
-  percent:
-
-    # If under or equal percent use that for inserting. (you can add more if you want) (Must contain 100)
-    100:
-      prefix: '&7[&b{group}&7] &7[&b{level}&7]'
-      suffix: ''
-      group: 'Pro'
-      execute: '{group}'
-
-  get:
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have killed &b{xp_type} &7and received &b{xp_get} &7xp.'
-  item:
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7Item multiplier &bx{xp_item} &7was applied.'
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have killed &b{xp_type} &7and received &b{xp_get} &7xp.'
-  boost:
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7Multiplier &bx{xp_multiplier} &7was applied.'
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have killed &b{xp_type} &7and received &b{xp_get} &7xp.'
-  both:
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7Multiplier &bx{xp_multiplier} &7and Item multiplier &bx{xp_item} &7was applied.'
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have killed &b{xp_type} &7and received &b{xp_get} &7xp.'
-  lose:
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost} &7xp.'
-  up:
-    - 'pvplevels broadcast null &7[&f&lP&b&lL&7] &f&l» &b{player} &7has leveled up to Level &b{level_next}&7!'
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have killed &b{xp_type} &7and received &b{xp_get} &7xp.'
-  down:
-    - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and now at Level &b{level}&7.'
+generate section same as Easy setup only add the levels section:
 
   # This section is for inserting commands into a specific level (if it contains) and a name for the execute group must be unique.
   levels:
@@ -186,41 +142,6 @@ generate:
         - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and now at Level &b{level}&7.'
       execute: '{group}{level}'
     5:
-      up:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level &b{level_next}&7.'
-        - 'pvplevels broadcast null &7[&f&lP&b&lL&7] &f&l» &b{player} &7has leveled up to Level &b{level_next}&7!'
-      down:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and now at Level &b{level}&7.'
-      execute: '{group}{level}'
-    6:
-      up:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level &b{level_next}&7.'
-        - 'pvplevels broadcast null &7[&f&lP&b&lL&7] &f&l» &b{player} &7has leveled up to Level &b{level_next}&7!'
-      down:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and now at Level &b{level}&7.'
-      execute: '{group}{level}'
-    7:
-      up:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level &b{level_next}&7.'
-        - 'pvplevels broadcast null &7[&f&lP&b&lL&7] &f&l» &b{player} &7has leveled up to Level &b{level_next}&7!'
-      down:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and now at Level &b{level}&7.'
-      execute: '{group}{level}'
-    8:
-      up:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level &b{level_next}&7.'
-        - 'pvplevels broadcast null &7[&f&lP&b&lL&7] &f&l» &b{player} &7has leveled up to Level &b{level_next}&7!'
-      down:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and now at Level &b{level}&7.'
-      execute: '{group}{level}'
-    9:
-      up:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level &b{level_next}&7.'
-        - 'pvplevels broadcast null &7[&f&lP&b&lL&7] &f&l» &b{player} &7has leveled up to Level &b{level_next}&7!'
-      down:
-        - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and now at Level &b{level}&7.'
-      execute: '{group}{level}'
-    10:
       up:
         - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level &b{level_next}&7.'
         - 'pvplevels broadcast null &7[&f&lP&b&lL&7] &f&l» &b{player} &7has leveled up to Level &b{level_next}&7!'
