@@ -271,3 +271,12 @@ default-last:
 [levels.yml](files/every-level/levels.yml)
 
 ---
+
+25 levels default with only last level commands:
+
+[execute.yml](files/only-last/execute.yml)
+
+[levels.yml](files/only-last/levels.yml)
+
+---
+
