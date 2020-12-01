@@ -183,6 +183,39 @@ default:
     xp: 0
 ```
 
+The executors is in execute.yml
+
+An executor is just the name of the section in execute.yml
+
+The top execute under the group name will be the standard executor for xp.get, item, boost, both, lose
+
+In the levels the execute means it will get this path like default.level.up, down
+
+And override in levels mean it will override the default xp.get, item, boost, both, lose
+
+```yaml
+default:
+  xp:
+    get: []
+    item: []
+    boost: []
+    both: []
+    lose: []
+  level:
+    up: []
+    down: []
+default-last:
+  xp:
+    get: []
+    item: []
+    boost: []
+    both: []
+    lose: []
+  level:
+    up: []
+    down: []
+```
+
 # Max level
 
 If you want to run commands if max level (+kills or cant get more xp) you can override the xp executor
