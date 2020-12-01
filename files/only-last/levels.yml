@@ -1,0 +1,166 @@
+#                                         #
+#                PvPLevels                #
+#                   by                    #
+#                MathiasMC                #
+#  Any ideas for the plugin or need help? #
+#           contact me on spigot          #
+#                                         #
+default:
+  execute: default
+  '0':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 0
+  '1':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 75
+  '2':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 1329
+  '3':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 3067
+  '4':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 4817
+  '5':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 5871
+  '6':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 6304
+  '7':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 6652
+  '8':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 8205
+  '9':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 10019
+  '10':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 10587
+  '11':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 10833
+  '12':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 12238
+  '13':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 13533
+  '14':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 13678
+  '15':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 14979
+  '16':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 16153
+  '17':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 16613
+  '18':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 18301
+  '19':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 19090
+  '20':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 20093
+  '21':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 21574
+  '22':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 21788
+  '23':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 21923
+  '24':
+    prefix: ''
+    suffix: ''
+    group: ''
+    execute: default
+    xp: 22581
+  '25':
+    prefix: ''
+    suffix: ''
+    group: ''
+    override: default-last
+    execute: default-last
+    xp: 23107
