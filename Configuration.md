@@ -168,8 +168,6 @@ default:
     prefix: ''
     suffix: ''
     group: ''
-    # You can also override the xp executor at the top per level if you want other commands (good for max level explained in max level section)
-    #override: default-last
     # This is selecting the executor from execute.yml for level.up, down
     execute: default
     # Dont touch xp must be 0 for start level
@@ -178,7 +176,9 @@ default:
     prefix: ''
     suffix: ''
     group: ''
-    execute: default
+    # You can also override the xp executor at the top per level if you want other commands (good for max level explained in max level section)
+    #override: default-last
+    execute: default-last
     # Dont touch xp must be 0 for start level
     xp: 0
 ```
