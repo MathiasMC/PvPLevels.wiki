@@ -3,6 +3,7 @@
  * [Medium setup (per level commands and using common message for get xp)](#medium-setup)
  * [Advanced setup (setup levels by you, how the xp system works)](#advanced-setup)
  * [Max level](#max-level)
+ * [Examples (full level setup)](#examples)
 
 **The configuration for the xp system is a advanced system i will provide some examples.**
 
@@ -259,3 +260,7 @@ default-last:
     down:
       - 'pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and now at Level &b{level}&7.'
 ```
+
+# Examples
+
+100 levels default with per level commands (soon)
