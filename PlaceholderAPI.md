@@ -85,51 +85,51 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 
 > `%pvplevels_top_<number>_kills_name%`<br>
 > Description: Returns player's name of TOP players by kills.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_kills%`<br>
 > Description: Returns kills amount of player of TOP players by kills.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_deaths_name%`<br>
 > Description: Returns player's name of TOP players by deaths.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_deaths%`<br>
 > Description: Returns deaths amount of player of TOP players by deaths.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_xp_name%`<br>
 > Description: Returns player's name of TOP players by XP.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_xp%`<br>
 > Description: Returns XP amount of player of TOP players by deaths.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_level_name%`<br>
 > Description: Returns player's name of TOP players by level.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_level%`<br>
 > Description: Returns level of player of TOP players by deaths.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_killstreak_name%`<br>
 > Description: Returns player's name of TOP players by killstreak.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_killstreak%`<br>
 > Description: Returns killstreak of player of TOP players by killstreak.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_killstreak_top_name%`<br>
 > Description: Returns player's name of TOP players by best killstreak.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_top_<number>_killstreak_top%`<br>
 > Description: Returns best killstreak of player of TOP players by best killstreak.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvplevels_helmet_remaining_durability%`<br>
 > Description: Returns remaining durability of item in helmet slot.
