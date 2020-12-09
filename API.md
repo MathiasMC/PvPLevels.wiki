@@ -3,6 +3,7 @@
  * [PlayerConnect](#PlayerConnect) 
  * [Events](#Events)
  * [PlayerDeathEvent](#PlayerDeathEvent)
+ * [PlayerGetXPEvent](#PlayerGetXPEvent)
  * [PlayerKillEvent](#PlayerKillEvent)
  * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
  * [PlayerLevelDownEvent](#PlayerLevelDownEvent)
@@ -141,6 +142,39 @@ public void onEvent(PlayerDeathEvent e) {
         player.sendMessage("You have 10 deaths now");
       }
   }
+```
+
+# PlayerGetXPEvent
+
+```java
+## Create
+PlayerGetXPEvent playerGetXPEvent = new PlayerGetXPEvent(player, entity or null, playerConnect, xpToSet);
+
+//You can run your own commands
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} Hey");
+playerGetXPEvent.setCommands(list);
+
+playerGetXPEvent.execute();
+
+
+## Listen
+@EventHandler
+public void onEvent(PlayerGetXPEvent e) {
+    final long xp = e.getXp();
+    final Player player = e.getPlayer();
+    final PlayerConnect playerConnect = e.getPlayerConnect();
+
+    //You can run your own commands
+    final ArrayList<String> list = new ArrayList<>();
+    list.add("pvplevels message {player} Hey");
+    e.setCommands(list);
+
+    e.setXp(xp + 10);
+    //You can change the xp got by using e.setXp(xp + 10);
+
+    player.sendMessage("You have got " + xp + " xp ( + 10 ) == " + e.getXp());
+}
 ```
 
 # PlayerKillEvent
