@@ -1,3 +1,4 @@
+ * [PlayerDeathEvent](#PlayerDeathEvent)
  * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
  * [PlayerLevelDownEvent](#PlayerLevelDownEvent)
 
@@ -53,6 +54,47 @@ playerLostXPEvent (Player lose xp) (getEntity may return null)
 
 ```
 
+# Events
+
+Every event created you must use the execute(); to execute the event (dont do that if you listen on the event)
+
+
+# PlayerDeathEvent
+
+```java
+
+## Create
+PlayerDeathEvent playerDeathEvent = new PlayerDeathEvent(player, entity or null, playerConnect, deathsToSet);
+
+//You can run your own commands for this level up
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} Hey");
+e.setCommands(list);
+
+playerDeathEvent.execute();
+
+
+## Listen
+@EventHandler
+public void onEvent(PlayerDeathEvent e) {
+    final long deaths = e.getDeaths();
+    if (deaths == 10) {
+        final Player player = e.getPlayer();
+        final PlayerConnect playerConnect = e.getPlayerConnect();
+
+        //You can run your own commands for this level up
+        final ArrayList<String> list = new ArrayList<>();
+        list.add("pvplevels message {player} Hey");
+        e.setCommands(list);
+
+        final Entity entity = e.getEntity(); //Will return null if not death by an entity
+
+        //You can change the deaths by using if you want to make it 11 e.setDeaths(11);
+
+        player.sendMessage("You have 10 deaths now");
+      }
+  }
+```
 
 # PlayerLevelUPEvent
 
@@ -63,7 +105,7 @@ Every event created you must use the execute(); to execute the event (dont do th
 ```java
 
 ## Create
-PlayerLevelUPEvent playerLevelUPEvent = new PlayerLevelUPEvent(player, entity, playerConnect, levelToSet);
+PlayerLevelUPEvent playerLevelUPEvent = new PlayerLevelUPEvent(player, entity or null, playerConnect, levelToSet);
 
 //You can run your own commands for this level up
 final ArrayList<String> list = new ArrayList<>();
@@ -89,7 +131,6 @@ playerLevelUPEvent.execute();
           player.sendMessage("You have got to level " + level); // return 10
 
           player.sendMessage("Last level was " + playerConnect.getLevel()); // return 9
-
       }
   }
 
