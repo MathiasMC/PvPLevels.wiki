@@ -5,6 +5,7 @@
  * [PlayerDeathEvent](#PlayerDeathEvent)
  * [PlayerGetXPEvent](#PlayerGetXPEvent)
  * [PlayerKillEvent](#PlayerKillEvent)
+ * [PlayerKillStreakEvent](#PlayerKillStreakEvent)
  * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
  * [PlayerLevelDownEvent](#PlayerLevelDownEvent)
 
@@ -209,6 +210,39 @@ public void onEvent(PlayerKillEvent e) {
         player.sendMessage("You have 10 kills now");
     }
 }
+```
+
+# PlayerKillStreakEvent
+```java
+## Create
+PlayerKillStreakEvent playerKillStreakEvent = new PlayerKillStreakEvent(player, killed, playerConnect(player), killstreakToSet);
+
+//You can run your own commands
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} Hey");
+playerKillStreakEvent.setCommands(list);
+
+playerKillStreakEvent.execute();
+
+
+## Listen
+@EventHandler
+  public void onEvent(PlayerKillStreakEvent e) {
+      final long killstreak = e.getKillstreak();
+      if (killstreak == 5) {
+          final Player player = e.getPlayer();
+          final PlayerConnect playerConnect = e.getPlayerConnect();
+
+          //You can run your own commands
+          final ArrayList<String> list = new ArrayList<>();
+          list.add("pvplevels message {player} Hey");
+          e.setCommands(list);
+
+          //You can change the killstreak if you want to e.setKillstreak(5);
+
+          player.sendMessage("You have got a kill streak of " + killstreak);
+      }
+  }
 ```
 
 # PlayerLevelUPEvent
