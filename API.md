@@ -49,3 +49,45 @@ PlayerLostKillStreakEvent (Player lost killstreak if > 0)
 playerLostXPEvent (Player lose xp) (getEntity may return null)
 
 ```
+
+
+# PlayerLevelUPEvent
+
+You can listen or create your own level up event by using
+
+Every event created you must use the execute(); to execute the event (dont do that if you listen on the event)
+
+```java
+
+## Create
+PlayerLevelUPEvent playerLevelUPEvent = new PlayerLevelUPEvent(player, entity, playerConnect, levelToSet);
+
+//You can sey your own commands for this level up
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} HEY");
+e.setCommands(list);
+
+playerLevelUPEvent.execute();
+
+
+## Listen
+@EventHandler
+  public void onEvent(PlayerLevelUPEvent e) {
+      final long level = e.getLevel();
+      if (level == 10) {
+          final Player player = e.getPlayer();
+          final PlayerConnect playerConnect = e.getPlayerConnect();
+
+          //You can sey your own commands for this level up
+          final ArrayList<String> list = new ArrayList<>();
+          list.add("pvplevels message {player} HEY");
+          e.setCommands(list);
+
+          player.sendMessage("You have got to level " + level); // return 10
+
+          player.sendMessage("Last level was " + playerConnect.getLevel()); // return 9
+
+      }
+  }
+
+```
