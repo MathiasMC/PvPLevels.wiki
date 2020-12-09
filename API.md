@@ -1,37 +1,48 @@
+ * [Getting the instance](#Getting-the-instance)
+ * [Methods](#Methods)
  * [PlayerConnect](#PlayerConnect) 
  * [Events](#Events)
  * [PlayerDeathEvent](#PlayerDeathEvent)
  * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
  * [PlayerLevelDownEvent](#PlayerLevelDownEvent)
 
-# API
+# Getting the instance
 
+You can get the api by using
 ```java
-PvPLevelsAPI.getInstance().getPlayerConnect(uuid); # Get a PlayerConnect for that uuid if not found will create one
+PvPLevelsAPI api = PvPLevelsAPI.getInstance();
+```
 
-PvPLevelsAPI.getInstance().unloadPlayerConnect(uuid); # Will remove PlayerConnect and create new one when requesting
 
-PvPLevelsAPI.getInstance().updatePlayerConnect(uuid); # Will remove and create new cached PlayerConnect with data from database
+# Methods
 
-PvPLevelsAPI.getInstance().deletePlayerConnect(uuid); # Will delete the data from the database (remember to unload the PlayerConnect)
+All methods
+```java
+api.getPlayerConnect(uuid); # Returns a PlayerConnect and create one if no one found
 
-PvPLevelsAPI.getInstance().listPlayerConnect(); # List of PlayerConnect
+api.unloadPlayerConnect(uuid); # Remove a PlayerConnect and PvPlevels will create a new one from the database, when requesting (Does not save before removing)
 
-PvPLevelsAPI.getInstance().getFileUtils(); # File Utils
+api.updatePlayerConnect(uuid); # Remove and create new cached PlayerConnect with data from database (Does not save before removing)
 
-PvPLevelsAPI.getInstance().getXPManager(); # XP Manager
+api.deletePlayerConnect(uuid); # Will delete the data from the database (remember to unload the PlayerConnect)
 
-PvPLevelsAPI.getInstance().getKillSessionManager(); # KillSession Manager
+api.listPlayerConnect(); # List of PlayerConnect
 
-PvPLevelsAPI.getInstance().getStatsManager(); # Stats Manager get stats with PlayerConnect
+api.getFileUtils(); # File Utils
 
-PvPLevelsAPI.getInstance().getPlaceholderManager(); # Placeholder Manager
+api.getXPManager(); # XP Manager
 
-PvPLevelsAPI.getInstance().getCalculateManager(); # Calculate Manager
+api.getKillSessionManager(); # KillSession Manager
 
-PvPLevelsAPI.getInstance().getStartLevel(); # Returns start level
+api.getStatsManager(); # Stats Manager get stats with PlayerConnect
 
-PvPLevelsAPI.getInstance().isDebug(); # Returns boolean (if debug enabled)
+api.getPlaceholderManager(); # Placeholder Manager
+
+api.getCalculateManager(); # Calculate Manager
+
+api.getStartLevel(); # Returns start level
+
+api.isDebug(); # Returns boolean (if debug enabled)
 ```
 
 # PlayerConnect
