@@ -49,7 +49,25 @@ api.getStartLevel(); # Returns start level
 
 api.isDebug(); # Returns boolean (if debug enabled)
 
+api.setDebug(boolean);
+
 api.getVersion(); # Returns version of PvPLevels
+
+api.unregisterAll(); # Unregister all events except required Level System Listeners
+
+api.unregisterPlayerJoin(); # Unregister PlayerJoin Listener (used by starting multiplier again)
+
+api.unregisterEntityDeath(); # Unregister EntityDeath Listener (used by the system to get and lose stats)
+
+api.unregisterEntityDamageByEntity(); # Unregister EntityDamageByEntity Listener (used to keep track of hit entity (if thrown in void))
+
+api.unregisterCreatureSpawn(); # Unregister CreatureSpawn Listener (used by spawners section in config.yml)
+
+api.unregisterBlockBreak(); # Unregister BlockBreak Listener (used by get xp from blocks feature)
+
+api.unregisterBlockPlace(); # Unregister BlockPlace Listener (used by get xp from blocks feature (fix duplicate xp by place and break block))
+
+api.unregisterPlayerMove(); # Unregister PlayerMove Listener (used by instant death feature)
 ```
 
 # PlayerConnect
