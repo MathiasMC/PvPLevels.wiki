@@ -1,3 +1,6 @@
+ * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
+ * [PlayerLevelDownEvent](#PlayerLevelDownEvent)
+
 # API
 
 ```java
@@ -62,9 +65,9 @@ Every event created you must use the execute(); to execute the event (dont do th
 ## Create
 PlayerLevelUPEvent playerLevelUPEvent = new PlayerLevelUPEvent(player, entity, playerConnect, levelToSet);
 
-//You can sey your own commands for this level up
+//You can run your own commands for this level up
 final ArrayList<String> list = new ArrayList<>();
-list.add("pvplevels message {player} HEY");
+list.add("pvplevels message {player} Hey");
 e.setCommands(list);
 
 playerLevelUPEvent.execute();
@@ -90,4 +93,11 @@ playerLevelUPEvent.execute();
       }
   }
 
+```
+
+# PlayerLevelDownEvent
+
+This event works the same as PlayerLevelUPEvent
+```java
+e.getLevel(); return the level you have got to
 ```
