@@ -134,7 +134,7 @@ Every event created you must use the execute(); to execute the event (dont do th
 
 ```java
 ## Create
-PlayerDeathEvent playerDeathEvent = new PlayerDeathEvent(player, entity or null, playerConnect, deathsToSet);
+final PlayerDeathEvent playerDeathEvent = new PlayerDeathEvent(player, entity or null, playerConnect, deathsToSet);
 
 //You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
@@ -148,22 +148,22 @@ playerDeathEvent.execute();
 @EventHandler
 public void onEvent(PlayerDeathEvent e) {
     final long deaths = e.getDeaths();
-    if (deaths == 10) {
+    if (deaths == 5) {
         final Player player = e.getPlayer();
+
         final PlayerConnect playerConnect = e.getPlayerConnect();
+
+        final Entity entity = e.getEntity(); // May return null
 
         //You can run your own commands
         final ArrayList<String> list = new ArrayList<>();
-        list.add("pvplevels message {player} Hey");
+        list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+        list.add("pvplevels message {player} \n");
+        list.add("pvplevels message {player} &7You now have " + deaths + " deaths");
+        list.add("pvplevels message {player} \n");
         e.setCommands(list);
-
-        final Entity entity = e.getEntity(); //Will return null if not death by an entity
-
-        //You can change the deaths, if you want by using e.setDeaths(11);
-
-        player.sendMessage("You have 10 deaths now");
-      }
-  }
+    }
+}
 ```
 
 # PlayerGetXPEvent
@@ -201,7 +201,7 @@ public void onEvent(PlayerGetXPEvent e) {
 # PlayerKillEvent
 ```java
 ## Create
-PlayerKillEvent playerKillEvent = new PlayerKillEvent(player, killed, playerConnect(player), killsToSet);
+final PlayerKillEvent playerKillEvent = new PlayerKillEvent(player, killed, playerConnect(player), killsToSet);
 
 //You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
@@ -215,19 +215,19 @@ playerKillEvent.execute();
 @EventHandler
 public void onEvent(PlayerKillEvent e) {
     final long kills = e.getKills();
-    if (kills == 10) {
+    if (kills == 5) {
         final Player player = e.getPlayer();
-        final Player killed = e.getKilled();
         final PlayerConnect playerConnect = e.getPlayerConnect();
 
-        //You can run your own commands for this level up
+        final Player killed = e.getKilled();
+
+        //You can run your own commands
         final ArrayList<String> list = new ArrayList<>();
-        list.add("pvplevels message {player} Hey");
+        list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+        list.add("pvplevels message {player} \n");
+        list.add("pvplevels message {player} &7You now have " + kills + " kills");
+        list.add("pvplevels message {player} \n");
         e.setCommands(list);
-
-        //You can change the kills, if you want by using e.setKills(11);
-
-        player.sendMessage("You have 10 kills now");
     }
 }
 ```
