@@ -3,6 +3,7 @@
  * [PlayerConnect](#PlayerConnect) 
  * [Events](#Events)
  * [PlayerDeathEvent](#PlayerDeathEvent)
+ * [PlayerKillEvent](#PlayerKillEvent)
  * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
  * [PlayerLevelDownEvent](#PlayerLevelDownEvent)
 
@@ -30,21 +31,20 @@ api.deletePlayerConnect(uuid); # Deleting the data from the database and unload 
 
 api.listPlayerConnect(); # List of PlayerConnect
 
+Managers:
 api.getFileUtils(); # File Utils
-
 api.getXPManager(); # XP Manager
-
+api.getActionBarManager(); # ActionBar Manager
 api.getKillSessionManager(); # KillSession Manager
-
 api.getStatsManager(); # Stats Manager get stats with PlayerConnect
-
 api.getPlaceholderManager(); # Placeholder Manager
-
 api.getCalculateManager(); # Calculate Manager
 
 api.getStartLevel(); # Returns start level
 
 api.isDebug(); # Returns boolean (if debug enabled)
+
+api.getVersion(); # Returns version of PvPLevels
 ```
 
 # PlayerConnect
@@ -137,18 +137,54 @@ public void onEvent(PlayerDeathEvent e) {
 
         final Entity entity = e.getEntity(); //Will return null if not death by an entity
 
-        //You can change the deaths by using if you want to make it 11 e.setDeaths(11);
+        //You can change the deaths if you want to make it 11 e.setDeaths(11);
 
         player.sendMessage("You have 10 deaths now");
       }
   }
 ```
 
-# PlayerLevelUPEvent
+# PlayerKillEvent
 
 You can listen or create your own level up event by using
 
-Every event created you must use the execute(); to execute the event (dont do that if you listen on the event)
+```java
+
+PlayerKillEvent playerKillEvent = new PlayerKillEvent(player, killed, playerConnect(player), killsToSet);
+
+//You can run your own commands
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} Hey");
+e.setCommands(list);
+
+playerKillEvent.execute();
+
+
+## Listen
+@EventHandler
+public void onEvent(PlayerKillEvent e) {
+    final long kills = e.getKills();
+    if (kills == 10) {
+        final Player player = e.getPlayer();
+        final Player killed = e.getKilled();
+        final PlayerConnect playerConnect = e.getPlayerConnect();
+
+        //You can run your own commands for this level up
+        final ArrayList<String> list = new ArrayList<>();
+        list.add("pvplevels message {player} Hey");
+        e.setCommands(list);
+
+        //You can change the kills if you want to make it 11 e.setKills(11);
+
+        player.sendMessage("You have 10 kills now");
+
+    }
+}
+```
+
+# PlayerLevelUPEvent
+
+You can listen or create your own level up event by using
 
 ```java
 
