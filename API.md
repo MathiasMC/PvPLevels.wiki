@@ -20,11 +20,13 @@ All methods
 ```java
 api.getPlayerConnect(uuid); # Returns a PlayerConnect and create one if no one found
 
-api.unloadPlayerConnect(uuid); # Remove a PlayerConnect and PvPlevels will create a new one from the database, when requesting (Does not save before removing)
+Will save before removing or updating
+api.unloadPlayerConnect(uuid); # Remove a PlayerConnect and PvPlevels will create a new one from the database, when requesting
+api.updatePlayerConnect(uuid); # Remove and create new cached PlayerConnect with data from database.
 
-api.updatePlayerConnect(uuid); # Remove and create new cached PlayerConnect with data from database (Does not save before removing)
+api.removePlayerConnect(uuid); # Remove PlayerConnect from cache without save
 
-api.deletePlayerConnect(uuid); # Will delete the data from the database (remember to unload the PlayerConnect)
+api.deletePlayerConnect(uuid); # Deleting the data from the database and unload everything about this player.
 
 api.listPlayerConnect(); # List of PlayerConnect
 
