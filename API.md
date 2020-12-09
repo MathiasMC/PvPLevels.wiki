@@ -141,7 +141,7 @@ public void onEvent(PlayerDeathEvent e) {
 
         final Entity entity = e.getEntity(); //Will return null if not death by an entity
 
-        //You can change the deaths if you want to make it 11 e.setDeaths(11);
+        //You can change the deaths, if you want by using e.setDeaths(11);
 
         player.sendMessage("You have 10 deaths now");
       }
@@ -174,8 +174,7 @@ public void onEvent(PlayerGetXPEvent e) {
     list.add("pvplevels message {player} Hey");
     e.setCommands(list);
 
-    e.setXp(xp + 10);
-    //You can change the xp got by using e.setXp(xp + 10);
+    //You can change the xp,if you want by using e.setXp(xp + 10); or e.setXp(playerConnect.getXp() + 10);
 
     player.sendMessage("You have got " + xp + " xp ( + 10 ) == " + e.getXp());
 }
@@ -208,7 +207,7 @@ public void onEvent(PlayerKillEvent e) {
         list.add("pvplevels message {player} Hey");
         e.setCommands(list);
 
-        //You can change the kills if you want to make it 11 e.setKills(11);
+        //You can change the kills, if you want by using e.setKills(11);
 
         player.sendMessage("You have 10 kills now");
     }
@@ -241,7 +240,7 @@ playerKillStreakEvent.execute();
           list.add("pvplevels message {player} Hey");
           e.setCommands(list);
 
-          //You can change the killstreak if you want to e.setKillstreak(5);
+          //You can change the killstreak, if you want by using e.setKillstreak(5);
 
           player.sendMessage("You have got a kill streak of " + killstreak);
       }
@@ -275,7 +274,7 @@ playerKillStreakTopEvent.execute();
           list.add("pvplevels message {player} Hey");
           e.setCommands(list);
 
-          //You can change the killstreak if you want to e.setKillstreak(7);
+          //You can change the killstreak, if you want by using e.setKillstreak(7);
 
           player.sendMessage("You have got a top kill streak of " + killstreak);
       }
@@ -374,7 +373,7 @@ playerLostKillStreakEvent.execute();
           list.add("pvplevels message {player} Hey");
           e.setCommands(list);
 
-          //You can change the killstreak if you want to e.setKillstreak(7);
+          //You can change the killstreak, if you want by using e.setKillstreak(7);
 
           player.sendMessage("You have lost a kill streak of " + killstreak);
       }
@@ -406,7 +405,7 @@ public void onEvent(PlayerLostXPEvent e) {
     list.add("pvplevels message {player} Hey");
     e.setCommands(list);
         
-    //You can change the xp if you want by using e.setXp(xp - 10);
+    //You can change the xp, if you want by using e.setXp(xp - 10); or e.setXp(playerConnect.getXp() - 10);
 
     player.sendMessage("You have lost " + xp + " xp");
 }
