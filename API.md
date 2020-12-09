@@ -302,7 +302,7 @@ playerKillStreakTopEvent.execute();
 # PlayerLevelDownEvent
 ```java
 ## Create
-PlayerLevelDownEvent playerLevelDownEvent = new PlayerLevelDownEvent(player, entity or null, playerConnect, levelToSet);
+final PlayerLevelDownEvent playerLevelDownEvent = new PlayerLevelDownEvent(player, entity or null, playerConnect, levelToSet);
 
 //You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
@@ -311,22 +311,27 @@ playerLevelDownEvent.setCommands(list);
 
 playerLevelDownEvent.execute();
 
+
 ## Listen
 @EventHandler
 public void onEvent(PlayerLevelDownEvent e) {
     final long level = e.getLevel();
-    if (level == 9) {
+    if (level == 4) {
         final Player player = e.getPlayer();
+
         final PlayerConnect playerConnect = e.getPlayerConnect();
+
+        final Entity entity = e.getEntity(); // May return null
 
         //You can run your own commands
         final ArrayList<String> list = new ArrayList<>();
-        list.add("pvplevels message {player} HEY");
+        list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+        list.add("pvplevels message {player} \n");
+        list.add("pvplevels message {player} &7You have lost a level");
+        list.add("pvplevels message {player} &7You have got to level " + level); // return 4
+        list.add("pvplevels message {player} &7Last level was " + playerConnect.getLevel()); // return 5
+        list.add("pvplevels message {player} \n");
         e.setCommands(list);
-
-        player.sendMessage("You have got to level " + level); // return 9
-
-        player.sendMessage("Last level was " + playerConnect.getLevel()); // return 10
     }
 }
 ```
@@ -334,7 +339,7 @@ public void onEvent(PlayerLevelDownEvent e) {
 # PlayerLevelUPEvent
 ```java
 ## Create
-PlayerLevelUPEvent playerLevelUPEvent = new PlayerLevelUPEvent(player, entity or null, playerConnect, levelToSet);
+final PlayerLevelUPEvent playerLevelUPEvent = new PlayerLevelUPEvent(player, entity or null, playerConnect, levelToSet);
 
 //You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
@@ -346,23 +351,26 @@ playerLevelUPEvent.execute();
 
 ## Listen
 @EventHandler
-  public void onEvent(PlayerLevelUPEvent e) {
-      final long level = e.getLevel();
-      if (level == 10) {
-          final Player player = e.getPlayer();
-          final PlayerConnect playerConnect = e.getPlayerConnect();
+public void onEvent(PlayerLevelUPEvent e) {
+    final long level = e.getLevel();
+    if (level == 5) {
+        final Player player = e.getPlayer();
 
-          //You can run your own commands
-          final ArrayList<String> list = new ArrayList<>();
-          list.add("pvplevels message {player} HEY");
-          e.setCommands(list);
+        final PlayerConnect playerConnect = e.getPlayerConnect();
 
-          player.sendMessage("You have got to level " + level); // return 10
+        final Entity entity = e.getEntity(); // May return null
 
-          player.sendMessage("Last level was " + playerConnect.getLevel()); // return 9
-      }
-  }
-
+        //You can run your own commands
+        final ArrayList<String> list = new ArrayList<>();
+        list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+        list.add("pvplevels message {player} \n");
+        list.add("pvplevels message {player} &b{player} &7has leveled up to Level &b{level_next}&7!");
+        list.add("pvplevels message {player} &7You have got to level " + level); // return 5
+        list.add("pvplevels message {player} &7Last level was " + playerConnect.getLevel()); // return 4
+        list.add("pvplevels message {player} \n");
+        e.setCommands(list);
+    }
+}
 ```
 
 # PlayerLostKillStreakEvent
