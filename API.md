@@ -6,8 +6,11 @@
  * [PlayerGetXPEvent](#PlayerGetXPEvent)
  * [PlayerKillEvent](#PlayerKillEvent)
  * [PlayerKillStreakEvent](#PlayerKillStreakEvent)
- * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
+ * [PlayerKillStreakTopEvent](#PlayerKillStreakTopEvent)
  * [PlayerLevelDownEvent](#PlayerLevelDownEvent)
+ * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
+ * [PlayerLostKillStreakEvent](#PlayerLostKillStreakEvent)
+ * [PlayerLostXPEvent](#PlayerLostXPEvent)
 
 # Getting the instance
 
@@ -245,6 +248,72 @@ playerKillStreakEvent.execute();
   }
 ```
 
+
+# PlayerKillStreakTopEvent
+```java
+## Create
+PlayerKillStreakTopEvent playerKillStreakTopEvent = new PlayerKillStreakTopEvent(player, killed, playerConnect(player), killstreakToSet);
+
+//You can run your own commands
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} Hey");
+playerKillStreakTopEvent.setCommands(list);
+
+playerKillStreakTopEvent.execute();
+
+
+## Listen
+@EventHandler
+  public void onEvent(PlayerKillStreakTopEvent e) {
+      final long killstreak = e.getKillstreak();
+      if (killstreak == 6) {
+          final Player player = e.getPlayer();
+          final PlayerConnect playerConnect = e.getPlayerConnect();
+
+          //You can run your own commands
+          final ArrayList<String> list = new ArrayList<>();
+          list.add("pvplevels message {player} Hey");
+          e.setCommands(list);
+
+          //You can change the killstreak if you want to e.setKillstreak(7);
+
+          player.sendMessage("You have got a top kill streak of " + killstreak);
+      }
+  }
+```
+
+# PlayerLevelDownEvent
+```java
+## Create
+PlayerLevelDownEvent playerLevelDownEvent = new PlayerLevelDownEvent(player, entity or null, playerConnect, levelToSet);
+
+//You can run your own commands
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} Hey");
+playerLevelDownEvent.setCommands(list);
+
+playerLevelDownEvent.execute();
+
+## Listen
+@EventHandler
+public void onEvent(PlayerLevelDownEvent e) {
+    final long level = e.getLevel();
+    if (level == 9) {
+        final Player player = e.getPlayer();
+        final PlayerConnect playerConnect = e.getPlayerConnect();
+
+        //You can run your own commands
+        final ArrayList<String> list = new ArrayList<>();
+        list.add("pvplevels message {player} HEY");
+        e.setCommands(list);
+
+        player.sendMessage("You have got to level " + level); // return 9
+
+        player.sendMessage("Last level was " + playerConnect.getLevel()); // return 10
+    }
+}
+```
+
 # PlayerLevelUPEvent
 ```java
 ## Create
@@ -279,34 +348,66 @@ playerLevelUPEvent.execute();
 
 ```
 
-# PlayerLevelDownEvent
+# PlayerLostKillStreakEvent
 ```java
 ## Create
-PlayerLevelDownEvent playerLevelDownEvent = new PlayerLevelDownEvent(player, entity or null, playerConnect, levelToSet);
+PlayerLostKillStreakEvent playerLostKillStreakEvent = new PlayerLostKillStreakEvent(player, playerConnect, killstreakToSet);
 
 //You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
 list.add("pvplevels message {player} Hey");
-playerLevelDownEvent.setCommands(list);
+playerLostKillStreakEvent.setCommands(list);
 
-playerLevelDownEvent.execute();
+playerLostKillStreakEvent.execute();
+
 
 ## Listen
 @EventHandler
-public void onEvent(PlayerLevelDownEvent e) {
-    final long level = e.getLevel();
-    if (level == 9) {
-        final Player player = e.getPlayer();
-        final PlayerConnect playerConnect = e.getPlayerConnect();
+  public void onEvent(PlayerLostKillStreakEvent e) {
+      final long killstreak = e.getKillstreak();
+      if (killstreak == 6) {
+          final Player player = e.getPlayer();
+          final PlayerConnect playerConnect = e.getPlayerConnect();
 
-        //You can run your own commands
-        final ArrayList<String> list = new ArrayList<>();
-        list.add("pvplevels message {player} HEY");
-        e.setCommands(list);
+          //You can run your own commands
+          final ArrayList<String> list = new ArrayList<>();
+          list.add("pvplevels message {player} Hey");
+          e.setCommands(list);
 
-        player.sendMessage("You have got to level " + level); // return 9
+          //You can change the killstreak if you want to e.setKillstreak(7);
 
-        player.sendMessage("Last level was " + playerConnect.getLevel()); // return 10
-    }
+          player.sendMessage("You have lost a kill streak of " + killstreak);
+      }
+  }
+```
+
+# PlayerLostXPEvent
+```java
+## Create
+PlayerLostXPEvent playerLostXPEvent = new PlayerLostXPEvent(player, entity or null, playerConnect, xpToSet);
+
+//You can run your own commands
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} Hey");
+playerLostXPEvent.setCommands(list);
+
+playerLostXPEvent.execute();
+
+
+## Listen
+@EventHandler
+public void onEvent(PlayerLostXPEvent e) {
+    final long xp = e.getXp();
+    final Player player = e.getPlayer();
+    final PlayerConnect playerConnect = e.getPlayerConnect();
+
+    //You can run your own commands
+    final ArrayList<String> list = new ArrayList<>();
+    list.add("pvplevels message {player} Hey");
+    e.setCommands(list);
+        
+    //You can change the xp if you want by using e.setXp(xp - 10);
+
+    player.sendMessage("You have lost " + xp + " xp");
 }
 ```
