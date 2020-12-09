@@ -1,3 +1,5 @@
+ * [PlayerConnect](#PlayerConnect) 
+ * [Events](#Events)
  * [PlayerDeathEvent](#PlayerDeathEvent)
  * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
  * [PlayerLevelDownEvent](#PlayerLevelDownEvent)
@@ -32,29 +34,62 @@ PvPLevelsAPI.getInstance().getStartLevel(); # Returns start level
 PvPLevelsAPI.getInstance().isDebug(); # Returns boolean (if debug enabled)
 ```
 
-## Events
+# PlayerConnect
+
+This class holds all information about the player and can be created or get by using
+
 ```java
-PlayerDeathEvent (Player get a death) (getEntity may return null)
+PlayerConnect playerConnect = PvPLevelsAPI.getInstance().getPlayerConnect(uuid);
 
-PlayerGetXPEvent (Player get xp)
+getGroup();
+getKills();
+getDeaths();
+getXp();
+getLevel();
+getKillstreak();
+getKillstreakTop();
+getMultiplier();
+getMultiplierTime();
+getMultiplierTimeLeft();
+getTime();
+getXpType();
+getXpLast();
+getXpLost();
+getXpItem();
+getSave();
 
-PlayerKillEvent (Player get a kill)
-
-PlayerKillStreakEvent (Player get killstreak)
-
-PlayerKillStreakTopEvent (Player get killstreak top)
-
-PlayerLevelDownEvent (Player level down) (getEntity may return null)
-
-PlayerLevelUPEvent (Player level up) (getEntity may return null)
-
-PlayerLostKillStreakEvent (Player lost killstreak if > 0)
-
-playerLostXPEvent (Player lose xp) (getEntity may return null)
-
+setGroup(String);
+setKills(long);
+setDeaths(long);
+setXp(long);
+setLevel(long);
+setKillstreak(long);
+setKillstreakTop(long);
+setMultiplier(double);
+setMultiplierTime(long);
+setMultiplierTimeLeft(long);
+setTime();
+setSave(long);
+setXpType(String);
+setXpLast(long);
+setXpLost(long);
+setXpItem(long);
+save();
 ```
 
 # Events
+
+```java
+PlayerDeathEvent
+PlayerGetXPEvent
+PlayerKillEvent
+PlayerKillStreakEvent
+PlayerKillStreakTopEvent
+PlayerLevelDownEvent
+PlayerLevelUPEvent
+PlayerLostKillStreakEvent
+playerLostXPEvent
+```
 
 Every event created you must use the execute(); to execute the event (dont do that if you listen on the event)
 
@@ -66,7 +101,7 @@ Every event created you must use the execute(); to execute the event (dont do th
 ## Create
 PlayerDeathEvent playerDeathEvent = new PlayerDeathEvent(player, entity or null, playerConnect, deathsToSet);
 
-//You can run your own commands for this level up
+//You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
 list.add("pvplevels message {player} Hey");
 e.setCommands(list);
@@ -82,7 +117,7 @@ public void onEvent(PlayerDeathEvent e) {
         final Player player = e.getPlayer();
         final PlayerConnect playerConnect = e.getPlayerConnect();
 
-        //You can run your own commands for this level up
+        //You can run your own commands
         final ArrayList<String> list = new ArrayList<>();
         list.add("pvplevels message {player} Hey");
         e.setCommands(list);
@@ -107,7 +142,7 @@ Every event created you must use the execute(); to execute the event (dont do th
 ## Create
 PlayerLevelUPEvent playerLevelUPEvent = new PlayerLevelUPEvent(player, entity or null, playerConnect, levelToSet);
 
-//You can run your own commands for this level up
+//You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
 list.add("pvplevels message {player} Hey");
 e.setCommands(list);
@@ -123,7 +158,7 @@ playerLevelUPEvent.execute();
           final Player player = e.getPlayer();
           final PlayerConnect playerConnect = e.getPlayerConnect();
 
-          //You can sey your own commands for this level up
+          //You can run your own commands
           final ArrayList<String> list = new ArrayList<>();
           list.add("pvplevels message {player} HEY");
           e.setCommands(list);
