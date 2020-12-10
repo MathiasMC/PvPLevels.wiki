@@ -113,6 +113,11 @@ setXpLast(long);
 setXpLost(long);
 setXpItem(long);
 save();
+
+startMultiplier(double, long);
+stopMultiplier();
+hasMultiplier();
+extendMultiplier(long);
 ```
 
 # Events
