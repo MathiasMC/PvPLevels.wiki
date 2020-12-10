@@ -3,6 +3,7 @@
  * [PlayerConnect](#PlayerConnect) 
  * [Events](#Events)
  * [PlayerDeathEvent](#PlayerDeathEvent)
+ * [PlayerGetMultiplierEvent](#PlayerGetMultiplierEvent)
  * [PlayerGetXPEvent](#PlayerGetXPEvent)
  * [PlayerKillEvent](#PlayerKillEvent)
  * [PlayerKillStreakEvent](#PlayerKillStreakEvent)
@@ -10,6 +11,7 @@
  * [PlayerLevelDownEvent](#PlayerLevelDownEvent)
  * [PlayerLevelUPEvent](#PlayerLevelUPEvent)
  * [PlayerLostKillStreakEvent](#PlayerLostKillStreakEvent)
+ * [PlayerLostMultiplierEvent](#PlayerLostMultiplierEvent)
  * [PlayerLostXPEvent](#PlayerLostXPEvent)
 
 # Getting the instance
@@ -152,6 +154,16 @@ public void onEvent(PlayerDeathEvent e) {
         e.setCommands(list);
     }
 }
+```
+
+# PlayerGetMultiplierEvent
+```java
+## Create
+
+
+
+## Listen
+
 ```
 
 # PlayerGetXPEvent
@@ -439,6 +451,16 @@ public void onEvent(PlayerLostKillStreakEvent e) {
     e.setCommands(list);
   }
 }
+```
+
+# PlayerLostMultiplierEvent
+```java
+## Create
+
+
+
+## Listen
+
 ```
 
 # PlayerLostXPEvent
