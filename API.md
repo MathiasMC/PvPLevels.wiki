@@ -147,7 +147,7 @@ public void onEvent(PlayerDeathEvent e) {
         final ArrayList<String> list = new ArrayList<>();
         list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
         list.add("pvplevels message {player} \n");
-        list.add("pvplevels message {player} &7You now have " + deaths + " deaths");
+        list.add("pvplevels message {player} &7You now have &b" + deaths + " &7deaths");
         list.add("pvplevels message {player} \n");
         e.setCommands(list);
     }
@@ -260,7 +260,7 @@ public void onEvent(PlayerKillEvent e) {
         final ArrayList<String> list = new ArrayList<>();
         list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
         list.add("pvplevels message {player} \n");
-        list.add("pvplevels message {player} &7You now have " + kills + " kills");
+        list.add("pvplevels message {player} &7You now have &b" + kills + " &7kills");
         list.add("pvplevels message {player} \n");
         e.setCommands(list);
     }
@@ -363,8 +363,8 @@ public void onEvent(PlayerLevelDownEvent e) {
         list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
         list.add("pvplevels message {player} \n");
         list.add("pvplevels message {player} &7You have lost a level");
-        list.add("pvplevels message {player} &7You have got to level " + level); // return 4
-        list.add("pvplevels message {player} &7Last level was " + playerConnect.getLevel()); // return 5
+        list.add("pvplevels message {player} &7You have got to level &b" + level); // return 4
+        list.add("pvplevels message {player} &7Last level was &b" + playerConnect.getLevel()); // return 5
         list.add("pvplevels message {player} \n");
         e.setCommands(list);
     }
@@ -400,8 +400,8 @@ public void onEvent(PlayerLevelUPEvent e) {
         list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
         list.add("pvplevels message {player} \n");
         list.add("pvplevels message {player} &b{player} &7has leveled up to Level &b{level_next}&7!");
-        list.add("pvplevels message {player} &7You have got to level " + level); // return 5
-        list.add("pvplevels message {player} &7Last level was " + playerConnect.getLevel()); // return 4
+        list.add("pvplevels message {player} &7You have got to level &b" + level); // return 5
+        list.add("pvplevels message {player} &7Last level was &b" + playerConnect.getLevel()); // return 4
         list.add("pvplevels message {player} \n");
         e.setCommands(list);
     }
