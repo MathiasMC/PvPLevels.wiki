@@ -469,17 +469,33 @@ playerLostXPEvent.execute();
 ## Listen
 @EventHandler
 public void onEvent(PlayerLostXPEvent e) {
-    final long xp = e.getXp();
-    final Player player = e.getPlayer();
-    final PlayerConnect playerConnect = e.getPlayerConnect();
+  final long setXP = e.getXp(); //Example 405
 
-    //You can run your own commands
-    final ArrayList<String> list = new ArrayList<>();
-    list.add("pvplevels message {player} Hey");
-    e.setCommands(list);
-        
-    //You can change the xp, if you want by using e.setXp(xp - 10); or e.setXp(playerConnect.getXp() - 10);
+  final Player player = e.getPlayer();
 
-    player.sendMessage("You have lost " + xp + " xp");
+  final PlayerConnect playerConnect = e.getPlayerConnect();
+
+  final Entity entity = e.getEntity(); // May return null
+
+  final long currentXP = playerConnect.getXp(); // Will return xp before lost xp event example 405 and lost amount is 2
+
+  final long lost = currentXP - setXP; // 405 - 403 == 2
+
+  final long extra = 10;
+
+  e.setXp(setXP - extra);
+
+  //You can run your own commands
+  final ArrayList < String > list = new ArrayList < >();
+  list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+  list.add("pvplevels message {player} \n");
+  list.add("pvplevels message {player} &7Amount before: &b" + currentXP);
+  list.add("pvplevels message {player} &7You have lost &b" + lost + " &7xp");
+  list.add("pvplevels message {player} &7- &b" + extra + " &7extra xp");
+  list.add("pvplevels message {player} &7Final set amount: &b" + e.getXp());
+  list.add("pvplevels message {player} &7From &b{source}");
+  list.add("pvplevels message {player} \n");
+
+  e.setCommands(list);
 }
 ```
