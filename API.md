@@ -183,18 +183,65 @@ playerGetXPEvent.execute();
 ## Listen
 @EventHandler
 public void onEvent(PlayerGetXPEvent e) {
-    final long xp = e.getXp();
-    final Player player = e.getPlayer();
-    final PlayerConnect playerConnect = e.getPlayerConnect();
+  final long setXP = e.getXp(); //Example 405
 
-    //You can run your own commands
-    final ArrayList<String> list = new ArrayList<>();
-    list.add("pvplevels message {player} Hey");
+  final Player player = e.getPlayer();
+
+  final PlayerConnect playerConnect = e.getPlayerConnect();
+
+  if (api.getXPManager().isMaxLevel(playerConnect)) { // Dont need to check
+    final ArrayList < String > list = new ArrayList < >();
+    list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+    list.add("pvplevels message {player} &7You cannot receive more xp, you have reached max level.");
     e.setCommands(list);
+    return;
+  }
 
-    //You can change the xp,if you want by using e.setXp(xp + 10); or e.setXp(playerConnect.getXp() + 10);
+  final Entity entity = e.getEntity(); // May return null
 
-    player.sendMessage("You have got " + xp + " xp ( + 10 ) == " + e.getXp());
+  final long currentXP = playerConnect.getXp(); // Will return xp before get xp event example 390
+
+  final long got = setXP - currentXP; // 405 - 390 == 15
+
+  final long extra = 10;
+
+  e.setXp(setXP + extra);
+
+  final long itemBoost = playerConnect.getXpItem(); // Will return 0 if no item boost
+
+  final double multiplier = playerConnect.getMultiplier(); // Will return 0 if no multiplier
+
+  String entityName = playerConnect.getXpType();
+  if (entityName.length() == 0) {
+    entityName = "Other source/command";
+  }
+
+  //You can run your own commands
+  final ArrayList < String > list = new ArrayList < >();
+  list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+  list.add("pvplevels message {player} \n");
+  list.add("pvplevels message {player} &7Amount before: &b" + currentXP);
+  list.add("pvplevels message {player} &7You have got &b" + got + " &7xp");
+  list.add("pvplevels message {player} &7+ &b" + extra + " &7extra xp");
+  list.add("pvplevels message {player} &7Final amount got: &b" + e.getXp());
+  list.add("pvplevels message {player} &7From &b" + entityName);
+  list.add("pvplevels message {player} \n");
+
+  if (multiplier != 0D) {
+    final String setTime = api.getStatsManager().getMultiplierTime(playerConnect);
+    final String timeLeft = api.getStatsManager().getMultiplierTimeLeft(playerConnect);
+    list.add("pvplevels message {player} &7Multiplier: &b" + multiplier);
+    list.add("pvplevels message {player} &7Time: &b" + setTime);
+    list.add("pvplevels message {player} &7Time Left: &b" + timeLeft);
+    list.add("pvplevels message {player} \n");
+  }
+
+  if (itemBoost != 0) {
+    list.add("pvplevels message {player} &7Item boost: &b" + itemBoost + " &7xp");
+    list.add("pvplevels message {player} \n");
+  }
+
+  e.setCommands(list);
 }
 ```
 
