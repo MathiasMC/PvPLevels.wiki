@@ -469,7 +469,7 @@ playerLostXPEvent.execute();
 ## Listen
 @EventHandler
 public void onEvent(PlayerLostXPEvent e) {
-  final long setXP = e.getXp(); //Example 405
+  final long setXP = e.getXp(); //Example 403
 
   final Player player = e.getPlayer();
 
