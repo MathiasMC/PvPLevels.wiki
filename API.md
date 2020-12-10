@@ -119,6 +119,9 @@ save();
 
 Every event created you must use the execute(); to execute the event (dont do that if you listen on the event)
 
+By default if you create an event no commands will be run if you want to set use ```e.setCommands(List<String>);```
+
+If you want to get default commands you can use ```e.setCommands(e.getDefaultCommands());```
 
 # PlayerDeathEvent
 
