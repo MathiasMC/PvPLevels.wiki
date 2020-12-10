@@ -115,18 +115,6 @@ save();
 
 # Events
 
-```java
-PlayerDeathEvent
-PlayerGetXPEvent
-PlayerKillEvent
-PlayerKillStreakEvent
-PlayerKillStreakTopEvent
-PlayerLevelDownEvent
-PlayerLevelUPEvent
-PlayerLostKillStreakEvent
-playerLostXPEvent
-```
-
 Every event created you must use the execute(); to execute the event (dont do that if you listen on the event)
 
 
