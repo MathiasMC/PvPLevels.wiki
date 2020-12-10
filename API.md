@@ -411,7 +411,7 @@ public void onEvent(PlayerLevelUPEvent e) {
 # PlayerLostKillStreakEvent
 ```java
 ## Create
-PlayerLostKillStreakEvent playerLostKillStreakEvent = new PlayerLostKillStreakEvent(player, playerConnect, killstreakToSet);
+final PlayerLostKillStreakEvent playerLostKillStreakEvent = new PlayerLostKillStreakEvent(player, playerConnect, killstreakToSet);
 
 //You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
@@ -423,22 +423,22 @@ playerLostKillStreakEvent.execute();
 
 ## Listen
 @EventHandler
-  public void onEvent(PlayerLostKillStreakEvent e) {
-      final long killstreak = e.getKillstreak();
-      if (killstreak == 6) {
-          final Player player = e.getPlayer();
-          final PlayerConnect playerConnect = e.getPlayerConnect();
+public void onEvent(PlayerLostKillStreakEvent e) {
+  final long killstreak = e.getKillstreak();
+  if (killstreak == 5) {
+    final Player player = e.getPlayer();
 
-          //You can run your own commands
-          final ArrayList<String> list = new ArrayList<>();
-          list.add("pvplevels message {player} Hey");
-          e.setCommands(list);
+    final PlayerConnect playerConnect = e.getPlayerConnect();
 
-          //You can change the killstreak, if you want by using e.setKillstreak(7);
-
-          player.sendMessage("You have lost a kill streak of " + killstreak);
-      }
+    //You can run your own commands
+    final ArrayList < String > list = new ArrayList < >();
+    list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+    list.add("pvplevels message {player} \n");
+    list.add("pvplevels message {player} &7You have lost a kill streak of &b" + killstreak);
+    list.add("pvplevels message {player} \n");
+    e.setCommands(list);
   }
+}
 ```
 
 # PlayerLostXPEvent
