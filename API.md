@@ -270,7 +270,7 @@ public void onEvent(PlayerKillEvent e) {
 # PlayerKillStreakEvent
 ```java
 ## Create
-PlayerKillStreakEvent playerKillStreakEvent = new PlayerKillStreakEvent(player, killed, playerConnect(player), killstreakToSet);
+final PlayerKillStreakEvent playerKillStreakEvent = new PlayerKillStreakEvent(player, killed, playerConnect(player), killstreakToSet);
 
 //You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
@@ -282,29 +282,29 @@ playerKillStreakEvent.execute();
 
 ## Listen
 @EventHandler
-  public void onEvent(PlayerKillStreakEvent e) {
-      final long killstreak = e.getKillstreak();
-      if (killstreak == 5) {
-          final Player player = e.getPlayer();
-          final PlayerConnect playerConnect = e.getPlayerConnect();
+public void onEvent(PlayerKillStreakEvent e) {
+  final long killstreak = e.getKillstreak()
+  if (killstreak == 5) {
+    final Player player = e.getPlayer();
 
-          //You can run your own commands
-          final ArrayList<String> list = new ArrayList<>();
-          list.add("pvplevels message {player} Hey");
-          e.setCommands(list);
+    final PlayerConnect playerConnect = e.getPlayerConnect();
 
-          //You can change the killstreak, if you want by using e.setKillstreak(5);
-
-          player.sendMessage("You have got a kill streak of " + killstreak);
-      }
+    //You can run your own commands
+    final ArrayList < String > list = new ArrayList < >();
+    list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+    list.add("pvplevels message {player} \n");
+    list.add("pvplevels message {player} &7You have got a kill streak of &b" + killstreak);
+    list.add("pvplevels message {player} \n");
+    e.setCommands(list);
   }
+}
 ```
 
 
 # PlayerKillStreakTopEvent
 ```java
 ## Create
-PlayerKillStreakTopEvent playerKillStreakTopEvent = new PlayerKillStreakTopEvent(player, killed, playerConnect(player), killstreakToSet);
+final PlayerKillStreakTopEvent playerKillStreakTopEvent = new PlayerKillStreakTopEvent(player, killed, playerConnect(player), killstreakToSet);
 
 //You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
@@ -316,22 +316,22 @@ playerKillStreakTopEvent.execute();
 
 ## Listen
 @EventHandler
-  public void onEvent(PlayerKillStreakTopEvent e) {
-      final long killstreak = e.getKillstreak();
-      if (killstreak == 6) {
-          final Player player = e.getPlayer();
-          final PlayerConnect playerConnect = e.getPlayerConnect();
+public void onEvent(PlayerKillStreakTopEvent e) {
+  final long killstreak = e.getKillstreak();
+  if (killstreak == 5) {
+    final Player player = e.getPlayer();
 
-          //You can run your own commands
-          final ArrayList<String> list = new ArrayList<>();
-          list.add("pvplevels message {player} Hey");
-          e.setCommands(list);
+    final PlayerConnect playerConnect = e.getPlayerConnect();
 
-          //You can change the killstreak, if you want by using e.setKillstreak(7);
-
-          player.sendMessage("You have got a top kill streak of " + killstreak);
-      }
+    //You can run your own commands
+    final ArrayList < String > list = new ArrayList < >();
+    list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+    list.add("pvplevels message {player} \n");
+    list.add("pvplevels message {player} &7You have got a top kill streak of &b" + killstreak);
+    list.add("pvplevels message {player} \n");
+    e.setCommands(list);
   }
+}
 ```
 
 # PlayerLevelDownEvent
