@@ -159,18 +159,43 @@ public void onEvent(PlayerDeathEvent e) {
 # PlayerGetMultiplierEvent
 ```java
 ## Create
+final PlayerGetMultiplierEvent playerGetMultiplierEvent = new PlayerGetMultiplierEvent(player, playerConnect, multiplier, seconds);
 
+//You can run your own commands
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} Hey");
+playerGetMultiplierEvent.setCommands(list);
+
+playerGetMultiplierEvent.execute();
 
 
 ## Listen
+@EventHandler
+public void onEvent(PlayerGetMultiplierEvent e) {
+  final double multiplier = e.getMultiplier();
 
+  final long seconds = e.getSeconds();
+
+  final Player player = e.getPlayer();
+
+  final PlayerConnect playerConnect = e.getPlayerConnect();
+
+  //You can run your own commands
+  final ArrayList < String > list = new ArrayList < >();
+  list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+  list.add("pvplevels message {player} \n");
+  list.add("pvplevels message {player} &7You have got an &b" + multiplier + " &7multiplier for &b" + seconds + " &7seconds");
+  list.add("pvplevels message {player} &7Time: &b" + api.getStatsManager().getTime(seconds));
+  list.add("pvplevels message {player} \n");
+  e.setCommands(list);
+}
 ```
 
 # PlayerGetXPEvent
 
 ```java
 ## Create
-PlayerGetXPEvent playerGetXPEvent = new PlayerGetXPEvent(player, entity or null, playerConnect, xpToSet);
+final PlayerGetXPEvent playerGetXPEvent = new PlayerGetXPEvent(player, entity or null, playerConnect, xpToSet);
 
 //You can run your own commands
 final ArrayList<String> list = new ArrayList<>();
@@ -456,11 +481,36 @@ public void onEvent(PlayerLostKillStreakEvent e) {
 # PlayerLostMultiplierEvent
 ```java
 ## Create
+final PlayerLostMultiplierEvent playerLostMultiplierEvent = new PlayerLostMultiplierEvent(player, playerConnect, multiplier/playerConnect.getMultiplier(), seconds/playerConnect.getMultiplierTime());
 
+//You can run your own commands
+final ArrayList<String> list = new ArrayList<>();
+list.add("pvplevels message {player} Hey");
+playerLostMultiplierEvent.setCommands(list);
+
+playerLostMultiplierEvent.execute();
 
 
 ## Listen
+@EventHandler
+public void onEvent(PlayerLostMultiplierEvent e) {
+  final double multiplier = e.getMultiplier();
 
+  final long seconds = e.getSeconds();
+
+  final OfflinePlayer offlinePlayer = e.getOfflinePlayer();
+
+  final PlayerConnect playerConnect = e.getPlayerConnect();
+
+  //You can run your own commands
+  final ArrayList < String > list = new ArrayList < >();
+  list.add("pvplevels message {player} &7[&f&lPvPlevelsAPI&7] &f&l»");
+  list.add("pvplevels message {player} \n");
+  list.add("pvplevels message {player} &7You have lost your " + multiplier + " &7multiplier that lasted &b" + seconds + " &7seconds");
+  list.add("pvplevels message {player} &7Time: &b" + api.getStatsManager().getTime(seconds));
+  list.add("pvplevels message {player} \n");
+  e.setCommands(list);
+}
 ```
 
 # PlayerLostXPEvent
