@@ -288,3 +288,9 @@ default-last:
 
 ---
 
+Only allow to work in different worlds
+
+[config.yml](files/config/config.yml)
+
+---
+
