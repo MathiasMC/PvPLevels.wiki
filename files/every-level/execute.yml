@@ -39,10 +39,6 @@ default:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default0:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -53,10 +49,6 @@ default0:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default1:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -67,10 +59,6 @@ default1:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default2:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -81,10 +69,6 @@ default2:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default3:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -95,10 +79,6 @@ default3:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default4:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -109,10 +89,6 @@ default4:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default5:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -123,10 +99,6 @@ default5:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default6:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -137,10 +109,6 @@ default6:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default7:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -151,10 +119,6 @@ default7:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default8:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -165,10 +129,6 @@ default8:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default9:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -179,10 +139,6 @@ default9:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default10:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -193,10 +149,6 @@ default10:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default11:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -207,10 +159,6 @@ default11:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default12:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -221,10 +169,6 @@ default12:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default13:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -235,10 +179,6 @@ default13:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default14:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -249,10 +189,6 @@ default14:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default15:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -263,10 +199,6 @@ default15:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default16:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -277,10 +209,6 @@ default16:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default17:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -291,10 +219,6 @@ default17:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default18:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -305,10 +229,6 @@ default18:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default19:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -319,10 +239,6 @@ default19:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default20:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -333,10 +249,6 @@ default20:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default21:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -347,10 +259,6 @@ default21:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default22:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -361,10 +269,6 @@ default22:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default23:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
@@ -375,10 +279,6 @@ default23:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost a level and
       now at Level &b{level}&7.
 default24:
-  xp:
-    lose:
-    - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have lost &b{xp_lost}
-      &7xp.
   level:
     up:
     - pvplevels message {player} &7[&f&lP&b&lL&7] &f&l» &7You have leveled up to Level
