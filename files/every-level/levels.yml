@@ -8,157 +8,157 @@
 default:
   execute: default
   '0':
-    prefix: '&7[&bdefault&7] &7[&b0&7]'
+    prefix: ''
     suffix: ''
     group: Bad
     execute: default0
     xp: 0
   '1':
-    prefix: '&7[&bdefault&7] &7[&b1&7]'
+    prefix: ''
     suffix: ''
     group: Bad
     execute: default1
     xp: 75
   '2':
-    prefix: '&7[&bdefault&7] &7[&b2&7]'
+    prefix: ''
     suffix: ''
     group: Bad
     execute: default2
     xp: 474
   '3':
-    prefix: '&7[&bdefault&7] &7[&b3&7]'
+    prefix: ''
     suffix: ''
     group: Bad
     execute: default3
     xp: 742
   '4':
-    prefix: '&7[&bdefault&7] &7[&b4&7]'
+    prefix: ''
     suffix: ''
     group: Bad
     execute: default4
     xp: 1028
   '5':
-    prefix: '&7[&bdefault&7] &7[&b5&7]'
+    prefix: ''
     suffix: ''
     group: Bad
     execute: default5
     xp: 1533
   '6':
-    prefix: '&7[&bdefault&7] &7[&b6&7]'
+    prefix: ''
     suffix: ''
     group: Better
     execute: default6
     xp: 2213
   '7':
-    prefix: '&7[&bdefault&7] &7[&b7&7]'
+    prefix: ''
     suffix: ''
     group: Better
     execute: default7
     xp: 2923
   '8':
-    prefix: '&7[&bdefault&7] &7[&b8&7]'
+    prefix: ''
     suffix: ''
     group: Better
     execute: default8
     xp: 3625
   '9':
-    prefix: '&7[&bdefault&7] &7[&b9&7]'
+    prefix: ''
     suffix: ''
     group: Better
     execute: default9
     xp: 4847
   '10':
-    prefix: '&7[&bdefault&7] &7[&b10&7]'
+    prefix: ''
     suffix: ''
     group: Better
     execute: default10
     xp: 5195
   '11':
-    prefix: '&7[&bdefault&7] &7[&b11&7]'
+    prefix: ''
     suffix: ''
     group: Better
     execute: default11
     xp: 5803
   '12':
-    prefix: '&7[&bdefault&7] &7[&b12&7]'
+    prefix: ''
     suffix: ''
     group: Better
     execute: default12
     xp: 5925
   '13':
-    prefix: '&7[&bdefault&7] &7[&b13&7]'
+    prefix: ''
     suffix: ''
     group: Better
     execute: default13
     xp: 6241
   '14':
-    prefix: '&7[&bdefault&7] &7[&b14&7]'
+    prefix: ''
     suffix: ''
     group: Good
     execute: default14
     xp: 6592
   '15':
-    prefix: '&7[&bdefault&7] &7[&b15&7]'
+    prefix: ''
     suffix: ''
     group: Good
     execute: default15
     xp: 7118
   '16':
-    prefix: '&7[&bdefault&7] &7[&b16&7]'
+    prefix: ''
     suffix: ''
     group: Good
     execute: default16
     xp: 8022
   '17':
-    prefix: '&7[&bdefault&7] &7[&b17&7]'
+    prefix: ''
     suffix: ''
     group: Good
     execute: default17
     xp: 8850
   '18':
-    prefix: '&7[&bdefault&7] &7[&b18&7]'
+    prefix: ''
     suffix: ''
     group: Good
     execute: default18
     xp: 9408
   '19':
-    prefix: '&7[&bdefault&7] &7[&b19&7]'
+    prefix: ''
     suffix: ''
     group: Good
     execute: default19
     xp: 10291
   '20':
-    prefix: '&7[&bdefault&7] &7[&b20&7]'
+    prefix: ''
     suffix: ''
     group: Good
     execute: default20
     xp: 10384
   '21':
-    prefix: '&7[&bdefault&7] &7[&b21&7]'
+    prefix: ''
     suffix: ''
     group: Pro
     execute: default21
     xp: 11325
   '22':
-    prefix: '&7[&bdefault&7] &7[&b22&7]'
+    prefix: ''
     suffix: ''
     group: Pro
     execute: default22
     xp: 12070
   '23':
-    prefix: '&7[&bdefault&7] &7[&b23&7]'
+    prefix: ''
     suffix: ''
     group: Pro
     execute: default23
     xp: 12937
   '24':
-    prefix: '&7[&bdefault&7] &7[&b24&7]'
+    prefix: ''
     suffix: ''
     group: Pro
     execute: default24
     xp: 13598
   '25':
-    prefix: '&7[&bdefault&7] &7[&b25&7]'
+    prefix: ''
     suffix: ''
     group: Pro
     override: default-last
