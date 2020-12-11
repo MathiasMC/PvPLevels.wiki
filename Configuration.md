@@ -280,3 +280,11 @@ default-last:
 
 ---
 
+25 levels default with last level commands and certain commands at level 10, 20:
+
+[execute.yml](files/certain-level/execute.yml)
+
+[levels.yml](files/certain-level/levels.yml)
+
+---
+
