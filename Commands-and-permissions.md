@@ -91,9 +91,12 @@
 > `group` - defines group name.<br>
 > `amount` - defines amount of levels to generate.
 
-# Group permission
-
+# Get Xp from group
 > `pvplevels.group.<group>`<br>
-> Description: Access to specific group.<br>
+> Description: Access to specific group to get xp.<br>
 > **Note:** The `group` must be preconfigured in `config.yml` and `levels.yml`.<br>
 > The group can be assigned/reset using `/pvplevels group set/reset <player> <group>`
+
+# Lose Xp from group
+> `pvplevels.group.<group>.lose`<br>
+> Description: Access to specific group to lose xp.<br>
