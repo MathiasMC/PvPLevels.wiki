@@ -99,4 +99,4 @@
 
 # Lose Xp from group
 > `pvplevels.group.<group>.lose`<br>
-> Description: Access to specific group to lose xp.<br>
+> Description: Access to specific group to lose xp (if enabled), get deaths.<br>
